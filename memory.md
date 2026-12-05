@@ -343,8 +343,9 @@ URI searches it first (the sample/pack trees are huge). Depth is Plugins > VST3 
 plugin = 4, well under `max_depth=10`. Browse with `plugins/VST3/<Vendor>` or
 `plugins/AUv2/<Vendor>` and pass the item's `uri` exactly as returned.
 
-Not yet verified in Live at time of writing: after the restart, load ValhallaRoom on a
-muted test track and read `get_device_parameters` to check the plug-in exposes its
-parameters with readable display values. Plug-ins only expose what Live sees: if the list
-is short, the plug-in needs **Configure** in Live's device header (see the Configure'd VST
-note above).
+Verified in Live 12.0.15 on 2026-12-05: ValhallaRoom loads and exposes 22 parameters with
+readable display values (mix, predelay, decay, HiCut, type = "Large Room", LoCut...).
+The load call returns before the device exists (its device list is empty): re-read
+`get_track_info`. Scaling is not linear (decay 0.019 = 2.00 s, HiCut 0.53 = 8000 Hz):
+bisect on the display value and read it back. If a plug-in exposes too few parameters,
+it needs **Configure** in Live's device header (see the Configure'd VST note above).
