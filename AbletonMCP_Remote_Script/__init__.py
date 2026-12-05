@@ -2850,12 +2850,22 @@ class AbletonMCP(ControlSurface):
                     browser_or_item.midi_effects,
                 ]
                 # Add optional categories that may not exist on all versions
-                for attr in ['clips', 'samples', 'packs', 'user_library', 'current_project', 'max_for_live']:
+                # 'plugins' holds third-party VST2/VST3/AU devices, e.g.
+                # query:Plugins#VST3:Valhalla%20DSP:ValhallaRoom
+                # (Plugins > VST3 > vendor > plugin = depth 4, well under max_depth).
+                for attr in ['plugins', 'clips', 'samples', 'packs', 'user_library', 'current_project', 'max_for_live']:
                     if hasattr(browser_or_item, attr):
                         cat = getattr(browser_or_item, attr)
                         if cat is not None:
                             categories.append(cat)
-                
+
+                # A plugin URI only lives under Plugins: search it first rather
+                # than walking the (much larger) sample and pack trees before it.
+                if isinstance(uri, str) and uri.startswith('query:Plugins'):
+                    plugins_cat = getattr(browser_or_item, 'plugins', None)
+                    if plugins_cat is not None:
+                        categories = [plugins_cat] + [c for c in categories if c is not plugins_cat]
+
                 for category in categories:
                     item = self._find_browser_item_by_uri(category, uri, max_depth, current_depth + 1)
                     if item:

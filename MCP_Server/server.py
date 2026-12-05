@@ -832,7 +832,9 @@ def load_instrument_or_effect(ctx: Context, track_index: int, uri: str, clip_ind
 
     Parameters:
     - track_index: The index of the track to load on (-1 for master)
-    - uri: The URI of the instrument or effect to load (e.g., 'query:Synths#Instrument%20Rack:Bass:FileId_5116')
+    - uri: The URI of the instrument or effect to load (e.g., 'query:Synths#Instrument%20Rack:Bass:FileId_5116').
+           Third-party plug-ins work too: list them with get_browser_items_at_path('plugins/VST3/<Vendor>')
+           (or 'plugins/AUv2/<Vendor>') and pass the item's URI, e.g. 'query:Plugins#VST3:Valhalla%20DSP:ValhallaRoom'.
     - clip_index: Optional clip slot index to select before loading (needed for .alc audio clips). Default -1 means no clip slot selection.
     """
     try:
@@ -1006,7 +1008,8 @@ def get_browser_items_at_path(ctx: Context, path: str) -> str:
     
     Parameters:
     - path: Path in the format "category/folder/subfolder"
-            where category is one of the available browser categories in Ableton
+            where category is one of the available browser categories in Ableton,
+            e.g. 'plugins/VST3/Valhalla DSP' for third-party plug-ins
     """
     try:
         ableton = get_ableton_connection()
