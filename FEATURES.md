@@ -33,7 +33,7 @@ Tu peux aussi parler au Remote Script sans passer par MCP : envoie
 | `get_device_parameters(track_index, device_index)` | Tous les paramètres d'un device avec valeur courante, plage et nom affiché |
 | `get_track_output_meter(track_index, duration_ms, interval_ms)` | Fait tourner le transport et renvoie le **pic** observé sur une fenêtre (défaut 2 s). Live expose du RMS post-fader, donc c'est bon pour **comparer des pistes entre elles**, pas comme référence dBFS absolue. Lance la lecture et soloe la piste avant |
 | `get_browser_tree(category_type)` | Arborescence du navigateur Live : `all`, `instruments`, `sounds`, `drums`, `audio_effects`, `midi_effects` |
-| `get_browser_items_at_path(path)` | Contenu d'un dossier du navigateur, avec les URI à charger |
+| `get_browser_items_at_path(path)` | Contenu d'un dossier du navigateur, avec les URI à charger. Les plug-ins tiers sont sous `plugins/VST3/<éditeur>` ou `plugins/AUv2/<éditeur>` |
 
 ## 2. Pistes
 
@@ -117,7 +117,7 @@ existant sans écraser le début.
 
 | Outil | Ce que ça fait |
 |---|---|
-| `load_instrument_or_effect(track_index, uri, clip_index=-1)` | Charge un instrument ou un effet par URI du navigateur (`-1` = master) |
+| `load_instrument_or_effect(track_index, uri, clip_index=-1)` | Charge un instrument ou un effet par URI du navigateur (`-1` = master), **plug-ins VST3/AU compris** (ex. `query:Plugins#VST3:Valhalla%20DSP:ValhallaRoom`) |
 | `load_drum_kit(track_index, rack_uri, kit_path)` | Charge un Drum Rack puis y charge un kit |
 | `set_device_parameter(track_index, device_index, parameter_index, value)` | Un paramètre, en 0.0–1.0 |
 | `batch_set_device_parameters(..., parameter_indices, values)` | Plusieurs paramètres en un seul aller-retour — c'est ça qu'il faut utiliser pour construire un patch |

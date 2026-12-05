@@ -332,3 +332,19 @@ bus limiting, i.e. the mastering limiter's job. Do the leave-one-out first; it i
 A long capture loop hung for 30 minutes once (Live busy exporting): keep each Bash call to a
 few captures, and after any aborted run clear solo / arm and delete the leftover clip in
 the MIX_TEST slot before the next one.
+
+## Third-party plug-ins (VST3/AU) load by URI since 2026-12-05
+
+`_find_browser_item_by_uri` never searched `browser.plugins`, so
+`load_instrument_or_effect` with `query:Plugins#VST3:Valhalla%20DSP:ValhallaRoom` failed
+with "Browser item ... not found" even though `get_browser_items_at_path('plugins/VST3/Valhalla DSP')`
+listed it as loadable. `plugins` is now in the searched categories, and a `query:Plugins…`
+URI searches it first (the sample/pack trees are huge). Depth is Plugins > VST3 > vendor >
+plugin = 4, well under `max_depth=10`. Browse with `plugins/VST3/<Vendor>` or
+`plugins/AUv2/<Vendor>` and pass the item's `uri` exactly as returned.
+
+Not yet verified in Live at time of writing: after the restart, load ValhallaRoom on a
+muted test track and read `get_device_parameters` to check the plug-in exposes its
+parameters with readable display values. Plug-ins only expose what Live sees: if the list
+is short, the plug-in needs **Configure** in Live's device header (see the Configure'd VST
+note above).
