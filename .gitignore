@@ -51,3 +51,6 @@ logs/
 *.adg
 *.adv
 *.asd
+
+# Vendor manuals (copyrighted, kept local only)
+docs/manuals/

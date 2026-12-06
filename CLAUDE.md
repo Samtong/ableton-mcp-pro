@@ -48,7 +48,8 @@ bisect on the displayed value and read it back. EQ Eight filter type: send `(k+0
 actually playing. For anything that matters, capture audio and measure it.
 
 **Locators** can be placed (`set_song_time` → `ensure_cue_at_current_time`) but never
-named. **MIDI pitch 60 is C3** in Live; give pitches as Hz + MIDI number.
+named. **MIDI pitch 60 is C3** in Live; give pitches as Hz + MIDI number. On Addictive Drums 2 the
+kick is **36 (C1)** and 60 is the ride: keymap in `docs/plugins/addictive-drums-2.md`.
 
 **Mixing.** Before blaming one track for the master's peaks or spectrum, mute it and
 re-capture. Compare against a profile built from the user's own references

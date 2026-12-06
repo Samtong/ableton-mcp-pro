@@ -164,3 +164,15 @@ the main track's clip slots (12.0 has none and crashes on them). It prints what 
   A crash right after loading means a structural difference: diff the parent/child paths
   of both sets to find it.
 - Tested 12.3.6 → 12.0.15 on a set with audio tracks, Delay and Reverb returns.
+
+## Plug-in parameters: plugin_params.py, vst3_params.py, plugin_config.py
+
+Make big plug-ins (MiniFreak V, Pro-Q 4, Saturn 2, Addictive Drums 2) controllable without
+clicking Configure in Live. The method and the per-plug-in sheets are in
+[docs/plugins/README.md](../docs/plugins/README.md).
+
+| Script | What it does |
+|---|---|
+| `plugin_params.py` | Lists every parameter with selector choices. Needs `pedalboard`. |
+| `vst3_params.py` | Reads the VST3 class UID and the ParamIDs. |
+| `plugin_config.py install[-all]` | Installs Live default configurations from `docs/plugins/configs/`. |
