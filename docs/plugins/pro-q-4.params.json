@@ -1,0 +1,4150 @@
+{
+ "band_1_used": {
+  "name": "Band 1 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_1_enabled": {
+  "name": "Band 1 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_1_frequency": {
+  "name": "Band 1 Frequency",
+  "steps": null
+ },
+ "band_1_gain": {
+  "name": "Band 1 Gain",
+  "steps": null
+ },
+ "band_1_q": {
+  "name": "Band 1 Q",
+  "steps": null
+ },
+ "band_1_shape": {
+  "name": "Band 1 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_1_slope": {
+  "name": "Band 1 Slope",
+  "steps": null
+ },
+ "band_1_stereo_placement": {
+  "name": "Band 1 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_1_speakers": {
+  "name": "Band 1 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_1_dynamic_range": {
+  "name": "Band 1 Dynamic Range",
+  "steps": null
+ },
+ "band_1_dynamics_enabled": {
+  "name": "Band 1 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_1_dynamics_auto": {
+  "name": "Band 1 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_1_threshold": {
+  "name": "Band 1 Threshold",
+  "steps": null
+ },
+ "band_1_attack": {
+  "name": "Band 1 Attack",
+  "steps": null
+ },
+ "band_1_release": {
+  "name": "Band 1 Release",
+  "steps": null
+ },
+ "band_1_external_side_chain": {
+  "name": "Band 1 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_1_side_chain_filtering": {
+  "name": "Band 1 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_1_side_chain_low_frequency": {
+  "name": "Band 1 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_1_side_chain_high_frequency": {
+  "name": "Band 1 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_1_side_chain_audition": {
+  "name": "Band 1 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_1_spectral_enabled": {
+  "name": "Band 1 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_1_spectral_density": {
+  "name": "Band 1 Spectral Density",
+  "steps": null
+ },
+ "band_1_solo": {
+  "name": "Band 1 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_2_used": {
+  "name": "Band 2 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_2_enabled": {
+  "name": "Band 2 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_2_frequency": {
+  "name": "Band 2 Frequency",
+  "steps": null
+ },
+ "band_2_gain": {
+  "name": "Band 2 Gain",
+  "steps": null
+ },
+ "band_2_q": {
+  "name": "Band 2 Q",
+  "steps": null
+ },
+ "band_2_shape": {
+  "name": "Band 2 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_2_slope": {
+  "name": "Band 2 Slope",
+  "steps": null
+ },
+ "band_2_stereo_placement": {
+  "name": "Band 2 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_2_speakers": {
+  "name": "Band 2 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_2_dynamic_range": {
+  "name": "Band 2 Dynamic Range",
+  "steps": null
+ },
+ "band_2_dynamics_enabled": {
+  "name": "Band 2 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_2_dynamics_auto": {
+  "name": "Band 2 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_2_threshold": {
+  "name": "Band 2 Threshold",
+  "steps": null
+ },
+ "band_2_attack": {
+  "name": "Band 2 Attack",
+  "steps": null
+ },
+ "band_2_release": {
+  "name": "Band 2 Release",
+  "steps": null
+ },
+ "band_2_external_side_chain": {
+  "name": "Band 2 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_2_side_chain_filtering": {
+  "name": "Band 2 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_2_side_chain_low_frequency": {
+  "name": "Band 2 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_2_side_chain_high_frequency": {
+  "name": "Band 2 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_2_side_chain_audition": {
+  "name": "Band 2 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_2_spectral_enabled": {
+  "name": "Band 2 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_2_spectral_density": {
+  "name": "Band 2 Spectral Density",
+  "steps": null
+ },
+ "band_2_solo": {
+  "name": "Band 2 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_3_used": {
+  "name": "Band 3 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_3_enabled": {
+  "name": "Band 3 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_3_frequency": {
+  "name": "Band 3 Frequency",
+  "steps": null
+ },
+ "band_3_gain": {
+  "name": "Band 3 Gain",
+  "steps": null
+ },
+ "band_3_q": {
+  "name": "Band 3 Q",
+  "steps": null
+ },
+ "band_3_shape": {
+  "name": "Band 3 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_3_slope": {
+  "name": "Band 3 Slope",
+  "steps": null
+ },
+ "band_3_stereo_placement": {
+  "name": "Band 3 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_3_speakers": {
+  "name": "Band 3 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_3_dynamic_range": {
+  "name": "Band 3 Dynamic Range",
+  "steps": null
+ },
+ "band_3_dynamics_enabled": {
+  "name": "Band 3 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_3_dynamics_auto": {
+  "name": "Band 3 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_3_threshold": {
+  "name": "Band 3 Threshold",
+  "steps": null
+ },
+ "band_3_attack": {
+  "name": "Band 3 Attack",
+  "steps": null
+ },
+ "band_3_release": {
+  "name": "Band 3 Release",
+  "steps": null
+ },
+ "band_3_external_side_chain": {
+  "name": "Band 3 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_3_side_chain_filtering": {
+  "name": "Band 3 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_3_side_chain_low_frequency": {
+  "name": "Band 3 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_3_side_chain_high_frequency": {
+  "name": "Band 3 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_3_side_chain_audition": {
+  "name": "Band 3 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_3_spectral_enabled": {
+  "name": "Band 3 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_3_spectral_density": {
+  "name": "Band 3 Spectral Density",
+  "steps": null
+ },
+ "band_3_solo": {
+  "name": "Band 3 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_4_used": {
+  "name": "Band 4 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_4_enabled": {
+  "name": "Band 4 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_4_frequency": {
+  "name": "Band 4 Frequency",
+  "steps": null
+ },
+ "band_4_gain": {
+  "name": "Band 4 Gain",
+  "steps": null
+ },
+ "band_4_q": {
+  "name": "Band 4 Q",
+  "steps": null
+ },
+ "band_4_shape": {
+  "name": "Band 4 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_4_slope": {
+  "name": "Band 4 Slope",
+  "steps": null
+ },
+ "band_4_stereo_placement": {
+  "name": "Band 4 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_4_speakers": {
+  "name": "Band 4 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_4_dynamic_range": {
+  "name": "Band 4 Dynamic Range",
+  "steps": null
+ },
+ "band_4_dynamics_enabled": {
+  "name": "Band 4 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_4_dynamics_auto": {
+  "name": "Band 4 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_4_threshold": {
+  "name": "Band 4 Threshold",
+  "steps": null
+ },
+ "band_4_attack": {
+  "name": "Band 4 Attack",
+  "steps": null
+ },
+ "band_4_release": {
+  "name": "Band 4 Release",
+  "steps": null
+ },
+ "band_4_external_side_chain": {
+  "name": "Band 4 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_4_side_chain_filtering": {
+  "name": "Band 4 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_4_side_chain_low_frequency": {
+  "name": "Band 4 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_4_side_chain_high_frequency": {
+  "name": "Band 4 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_4_side_chain_audition": {
+  "name": "Band 4 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_4_spectral_enabled": {
+  "name": "Band 4 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_4_spectral_density": {
+  "name": "Band 4 Spectral Density",
+  "steps": null
+ },
+ "band_4_solo": {
+  "name": "Band 4 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_5_used": {
+  "name": "Band 5 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_5_enabled": {
+  "name": "Band 5 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_5_frequency": {
+  "name": "Band 5 Frequency",
+  "steps": null
+ },
+ "band_5_gain": {
+  "name": "Band 5 Gain",
+  "steps": null
+ },
+ "band_5_q": {
+  "name": "Band 5 Q",
+  "steps": null
+ },
+ "band_5_shape": {
+  "name": "Band 5 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_5_slope": {
+  "name": "Band 5 Slope",
+  "steps": null
+ },
+ "band_5_stereo_placement": {
+  "name": "Band 5 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_5_speakers": {
+  "name": "Band 5 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_5_dynamic_range": {
+  "name": "Band 5 Dynamic Range",
+  "steps": null
+ },
+ "band_5_dynamics_enabled": {
+  "name": "Band 5 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_5_dynamics_auto": {
+  "name": "Band 5 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_5_threshold": {
+  "name": "Band 5 Threshold",
+  "steps": null
+ },
+ "band_5_attack": {
+  "name": "Band 5 Attack",
+  "steps": null
+ },
+ "band_5_release": {
+  "name": "Band 5 Release",
+  "steps": null
+ },
+ "band_5_external_side_chain": {
+  "name": "Band 5 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_5_side_chain_filtering": {
+  "name": "Band 5 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_5_side_chain_low_frequency": {
+  "name": "Band 5 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_5_side_chain_high_frequency": {
+  "name": "Band 5 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_5_side_chain_audition": {
+  "name": "Band 5 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_5_spectral_enabled": {
+  "name": "Band 5 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_5_spectral_density": {
+  "name": "Band 5 Spectral Density",
+  "steps": null
+ },
+ "band_5_solo": {
+  "name": "Band 5 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_6_used": {
+  "name": "Band 6 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_6_enabled": {
+  "name": "Band 6 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_6_frequency": {
+  "name": "Band 6 Frequency",
+  "steps": null
+ },
+ "band_6_gain": {
+  "name": "Band 6 Gain",
+  "steps": null
+ },
+ "band_6_q": {
+  "name": "Band 6 Q",
+  "steps": null
+ },
+ "band_6_shape": {
+  "name": "Band 6 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_6_slope": {
+  "name": "Band 6 Slope",
+  "steps": null
+ },
+ "band_6_stereo_placement": {
+  "name": "Band 6 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_6_speakers": {
+  "name": "Band 6 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_6_dynamic_range": {
+  "name": "Band 6 Dynamic Range",
+  "steps": null
+ },
+ "band_6_dynamics_enabled": {
+  "name": "Band 6 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_6_dynamics_auto": {
+  "name": "Band 6 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_6_threshold": {
+  "name": "Band 6 Threshold",
+  "steps": null
+ },
+ "band_6_attack": {
+  "name": "Band 6 Attack",
+  "steps": null
+ },
+ "band_6_release": {
+  "name": "Band 6 Release",
+  "steps": null
+ },
+ "band_6_external_side_chain": {
+  "name": "Band 6 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_6_side_chain_filtering": {
+  "name": "Band 6 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_6_side_chain_low_frequency": {
+  "name": "Band 6 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_6_side_chain_high_frequency": {
+  "name": "Band 6 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_6_side_chain_audition": {
+  "name": "Band 6 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_6_spectral_enabled": {
+  "name": "Band 6 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_6_spectral_density": {
+  "name": "Band 6 Spectral Density",
+  "steps": null
+ },
+ "band_6_solo": {
+  "name": "Band 6 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_7_used": {
+  "name": "Band 7 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_7_enabled": {
+  "name": "Band 7 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_7_frequency": {
+  "name": "Band 7 Frequency",
+  "steps": null
+ },
+ "band_7_gain": {
+  "name": "Band 7 Gain",
+  "steps": null
+ },
+ "band_7_q": {
+  "name": "Band 7 Q",
+  "steps": null
+ },
+ "band_7_shape": {
+  "name": "Band 7 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_7_slope": {
+  "name": "Band 7 Slope",
+  "steps": null
+ },
+ "band_7_stereo_placement": {
+  "name": "Band 7 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_7_speakers": {
+  "name": "Band 7 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_7_dynamic_range": {
+  "name": "Band 7 Dynamic Range",
+  "steps": null
+ },
+ "band_7_dynamics_enabled": {
+  "name": "Band 7 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_7_dynamics_auto": {
+  "name": "Band 7 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_7_threshold": {
+  "name": "Band 7 Threshold",
+  "steps": null
+ },
+ "band_7_attack": {
+  "name": "Band 7 Attack",
+  "steps": null
+ },
+ "band_7_release": {
+  "name": "Band 7 Release",
+  "steps": null
+ },
+ "band_7_external_side_chain": {
+  "name": "Band 7 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_7_side_chain_filtering": {
+  "name": "Band 7 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_7_side_chain_low_frequency": {
+  "name": "Band 7 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_7_side_chain_high_frequency": {
+  "name": "Band 7 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_7_side_chain_audition": {
+  "name": "Band 7 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_7_spectral_enabled": {
+  "name": "Band 7 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_7_spectral_density": {
+  "name": "Band 7 Spectral Density",
+  "steps": null
+ },
+ "band_7_solo": {
+  "name": "Band 7 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_8_used": {
+  "name": "Band 8 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_8_enabled": {
+  "name": "Band 8 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_8_frequency": {
+  "name": "Band 8 Frequency",
+  "steps": null
+ },
+ "band_8_gain": {
+  "name": "Band 8 Gain",
+  "steps": null
+ },
+ "band_8_q": {
+  "name": "Band 8 Q",
+  "steps": null
+ },
+ "band_8_shape": {
+  "name": "Band 8 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_8_slope": {
+  "name": "Band 8 Slope",
+  "steps": null
+ },
+ "band_8_stereo_placement": {
+  "name": "Band 8 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_8_speakers": {
+  "name": "Band 8 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_8_dynamic_range": {
+  "name": "Band 8 Dynamic Range",
+  "steps": null
+ },
+ "band_8_dynamics_enabled": {
+  "name": "Band 8 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_8_dynamics_auto": {
+  "name": "Band 8 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_8_threshold": {
+  "name": "Band 8 Threshold",
+  "steps": null
+ },
+ "band_8_attack": {
+  "name": "Band 8 Attack",
+  "steps": null
+ },
+ "band_8_release": {
+  "name": "Band 8 Release",
+  "steps": null
+ },
+ "band_8_external_side_chain": {
+  "name": "Band 8 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_8_side_chain_filtering": {
+  "name": "Band 8 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_8_side_chain_low_frequency": {
+  "name": "Band 8 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_8_side_chain_high_frequency": {
+  "name": "Band 8 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_8_side_chain_audition": {
+  "name": "Band 8 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_8_spectral_enabled": {
+  "name": "Band 8 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_8_spectral_density": {
+  "name": "Band 8 Spectral Density",
+  "steps": null
+ },
+ "band_8_solo": {
+  "name": "Band 8 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_9_used": {
+  "name": "Band 9 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_9_enabled": {
+  "name": "Band 9 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_9_frequency": {
+  "name": "Band 9 Frequency",
+  "steps": null
+ },
+ "band_9_gain": {
+  "name": "Band 9 Gain",
+  "steps": null
+ },
+ "band_9_q": {
+  "name": "Band 9 Q",
+  "steps": null
+ },
+ "band_9_shape": {
+  "name": "Band 9 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_9_slope": {
+  "name": "Band 9 Slope",
+  "steps": null
+ },
+ "band_9_stereo_placement": {
+  "name": "Band 9 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_9_speakers": {
+  "name": "Band 9 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_9_dynamic_range": {
+  "name": "Band 9 Dynamic Range",
+  "steps": null
+ },
+ "band_9_dynamics_enabled": {
+  "name": "Band 9 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_9_dynamics_auto": {
+  "name": "Band 9 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_9_threshold": {
+  "name": "Band 9 Threshold",
+  "steps": null
+ },
+ "band_9_attack": {
+  "name": "Band 9 Attack",
+  "steps": null
+ },
+ "band_9_release": {
+  "name": "Band 9 Release",
+  "steps": null
+ },
+ "band_9_external_side_chain": {
+  "name": "Band 9 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_9_side_chain_filtering": {
+  "name": "Band 9 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_9_side_chain_low_frequency": {
+  "name": "Band 9 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_9_side_chain_high_frequency": {
+  "name": "Band 9 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_9_side_chain_audition": {
+  "name": "Band 9 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_9_spectral_enabled": {
+  "name": "Band 9 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_9_spectral_density": {
+  "name": "Band 9 Spectral Density",
+  "steps": null
+ },
+ "band_9_solo": {
+  "name": "Band 9 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_10_used": {
+  "name": "Band 10 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_10_enabled": {
+  "name": "Band 10 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_10_frequency": {
+  "name": "Band 10 Frequency",
+  "steps": null
+ },
+ "band_10_gain": {
+  "name": "Band 10 Gain",
+  "steps": null
+ },
+ "band_10_q": {
+  "name": "Band 10 Q",
+  "steps": null
+ },
+ "band_10_shape": {
+  "name": "Band 10 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_10_slope": {
+  "name": "Band 10 Slope",
+  "steps": null
+ },
+ "band_10_stereo_placement": {
+  "name": "Band 10 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_10_speakers": {
+  "name": "Band 10 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_10_dynamic_range": {
+  "name": "Band 10 Dynamic Range",
+  "steps": null
+ },
+ "band_10_dynamics_enabled": {
+  "name": "Band 10 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_10_dynamics_auto": {
+  "name": "Band 10 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_10_threshold": {
+  "name": "Band 10 Threshold",
+  "steps": null
+ },
+ "band_10_attack": {
+  "name": "Band 10 Attack",
+  "steps": null
+ },
+ "band_10_release": {
+  "name": "Band 10 Release",
+  "steps": null
+ },
+ "band_10_external_side_chain": {
+  "name": "Band 10 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_10_side_chain_filtering": {
+  "name": "Band 10 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_10_side_chain_low_frequency": {
+  "name": "Band 10 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_10_side_chain_high_frequency": {
+  "name": "Band 10 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_10_side_chain_audition": {
+  "name": "Band 10 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_10_spectral_enabled": {
+  "name": "Band 10 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_10_spectral_density": {
+  "name": "Band 10 Spectral Density",
+  "steps": null
+ },
+ "band_10_solo": {
+  "name": "Band 10 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_11_used": {
+  "name": "Band 11 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_11_enabled": {
+  "name": "Band 11 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_11_frequency": {
+  "name": "Band 11 Frequency",
+  "steps": null
+ },
+ "band_11_gain": {
+  "name": "Band 11 Gain",
+  "steps": null
+ },
+ "band_11_q": {
+  "name": "Band 11 Q",
+  "steps": null
+ },
+ "band_11_shape": {
+  "name": "Band 11 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_11_slope": {
+  "name": "Band 11 Slope",
+  "steps": null
+ },
+ "band_11_stereo_placement": {
+  "name": "Band 11 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_11_speakers": {
+  "name": "Band 11 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_11_dynamic_range": {
+  "name": "Band 11 Dynamic Range",
+  "steps": null
+ },
+ "band_11_dynamics_enabled": {
+  "name": "Band 11 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_11_dynamics_auto": {
+  "name": "Band 11 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_11_threshold": {
+  "name": "Band 11 Threshold",
+  "steps": null
+ },
+ "band_11_attack": {
+  "name": "Band 11 Attack",
+  "steps": null
+ },
+ "band_11_release": {
+  "name": "Band 11 Release",
+  "steps": null
+ },
+ "band_11_external_side_chain": {
+  "name": "Band 11 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_11_side_chain_filtering": {
+  "name": "Band 11 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_11_side_chain_low_frequency": {
+  "name": "Band 11 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_11_side_chain_high_frequency": {
+  "name": "Band 11 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_11_side_chain_audition": {
+  "name": "Band 11 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_11_spectral_enabled": {
+  "name": "Band 11 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_11_spectral_density": {
+  "name": "Band 11 Spectral Density",
+  "steps": null
+ },
+ "band_11_solo": {
+  "name": "Band 11 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_12_used": {
+  "name": "Band 12 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_12_enabled": {
+  "name": "Band 12 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_12_frequency": {
+  "name": "Band 12 Frequency",
+  "steps": null
+ },
+ "band_12_gain": {
+  "name": "Band 12 Gain",
+  "steps": null
+ },
+ "band_12_q": {
+  "name": "Band 12 Q",
+  "steps": null
+ },
+ "band_12_shape": {
+  "name": "Band 12 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_12_slope": {
+  "name": "Band 12 Slope",
+  "steps": null
+ },
+ "band_12_stereo_placement": {
+  "name": "Band 12 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_12_speakers": {
+  "name": "Band 12 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_12_dynamic_range": {
+  "name": "Band 12 Dynamic Range",
+  "steps": null
+ },
+ "band_12_dynamics_enabled": {
+  "name": "Band 12 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_12_dynamics_auto": {
+  "name": "Band 12 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_12_threshold": {
+  "name": "Band 12 Threshold",
+  "steps": null
+ },
+ "band_12_attack": {
+  "name": "Band 12 Attack",
+  "steps": null
+ },
+ "band_12_release": {
+  "name": "Band 12 Release",
+  "steps": null
+ },
+ "band_12_external_side_chain": {
+  "name": "Band 12 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_12_side_chain_filtering": {
+  "name": "Band 12 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_12_side_chain_low_frequency": {
+  "name": "Band 12 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_12_side_chain_high_frequency": {
+  "name": "Band 12 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_12_side_chain_audition": {
+  "name": "Band 12 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_12_spectral_enabled": {
+  "name": "Band 12 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_12_spectral_density": {
+  "name": "Band 12 Spectral Density",
+  "steps": null
+ },
+ "band_12_solo": {
+  "name": "Band 12 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_13_used": {
+  "name": "Band 13 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_13_enabled": {
+  "name": "Band 13 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_13_frequency": {
+  "name": "Band 13 Frequency",
+  "steps": null
+ },
+ "band_13_gain": {
+  "name": "Band 13 Gain",
+  "steps": null
+ },
+ "band_13_q": {
+  "name": "Band 13 Q",
+  "steps": null
+ },
+ "band_13_shape": {
+  "name": "Band 13 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_13_slope": {
+  "name": "Band 13 Slope",
+  "steps": null
+ },
+ "band_13_stereo_placement": {
+  "name": "Band 13 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_13_speakers": {
+  "name": "Band 13 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_13_dynamic_range": {
+  "name": "Band 13 Dynamic Range",
+  "steps": null
+ },
+ "band_13_dynamics_enabled": {
+  "name": "Band 13 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_13_dynamics_auto": {
+  "name": "Band 13 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_13_threshold": {
+  "name": "Band 13 Threshold",
+  "steps": null
+ },
+ "band_13_attack": {
+  "name": "Band 13 Attack",
+  "steps": null
+ },
+ "band_13_release": {
+  "name": "Band 13 Release",
+  "steps": null
+ },
+ "band_13_external_side_chain": {
+  "name": "Band 13 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_13_side_chain_filtering": {
+  "name": "Band 13 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_13_side_chain_low_frequency": {
+  "name": "Band 13 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_13_side_chain_high_frequency": {
+  "name": "Band 13 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_13_side_chain_audition": {
+  "name": "Band 13 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_13_spectral_enabled": {
+  "name": "Band 13 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_13_spectral_density": {
+  "name": "Band 13 Spectral Density",
+  "steps": null
+ },
+ "band_13_solo": {
+  "name": "Band 13 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_14_used": {
+  "name": "Band 14 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_14_enabled": {
+  "name": "Band 14 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_14_frequency": {
+  "name": "Band 14 Frequency",
+  "steps": null
+ },
+ "band_14_gain": {
+  "name": "Band 14 Gain",
+  "steps": null
+ },
+ "band_14_q": {
+  "name": "Band 14 Q",
+  "steps": null
+ },
+ "band_14_shape": {
+  "name": "Band 14 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_14_slope": {
+  "name": "Band 14 Slope",
+  "steps": null
+ },
+ "band_14_stereo_placement": {
+  "name": "Band 14 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_14_speakers": {
+  "name": "Band 14 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_14_dynamic_range": {
+  "name": "Band 14 Dynamic Range",
+  "steps": null
+ },
+ "band_14_dynamics_enabled": {
+  "name": "Band 14 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_14_dynamics_auto": {
+  "name": "Band 14 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_14_threshold": {
+  "name": "Band 14 Threshold",
+  "steps": null
+ },
+ "band_14_attack": {
+  "name": "Band 14 Attack",
+  "steps": null
+ },
+ "band_14_release": {
+  "name": "Band 14 Release",
+  "steps": null
+ },
+ "band_14_external_side_chain": {
+  "name": "Band 14 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_14_side_chain_filtering": {
+  "name": "Band 14 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_14_side_chain_low_frequency": {
+  "name": "Band 14 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_14_side_chain_high_frequency": {
+  "name": "Band 14 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_14_side_chain_audition": {
+  "name": "Band 14 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_14_spectral_enabled": {
+  "name": "Band 14 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_14_spectral_density": {
+  "name": "Band 14 Spectral Density",
+  "steps": null
+ },
+ "band_14_solo": {
+  "name": "Band 14 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_15_used": {
+  "name": "Band 15 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_15_enabled": {
+  "name": "Band 15 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_15_frequency": {
+  "name": "Band 15 Frequency",
+  "steps": null
+ },
+ "band_15_gain": {
+  "name": "Band 15 Gain",
+  "steps": null
+ },
+ "band_15_q": {
+  "name": "Band 15 Q",
+  "steps": null
+ },
+ "band_15_shape": {
+  "name": "Band 15 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_15_slope": {
+  "name": "Band 15 Slope",
+  "steps": null
+ },
+ "band_15_stereo_placement": {
+  "name": "Band 15 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_15_speakers": {
+  "name": "Band 15 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_15_dynamic_range": {
+  "name": "Band 15 Dynamic Range",
+  "steps": null
+ },
+ "band_15_dynamics_enabled": {
+  "name": "Band 15 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_15_dynamics_auto": {
+  "name": "Band 15 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_15_threshold": {
+  "name": "Band 15 Threshold",
+  "steps": null
+ },
+ "band_15_attack": {
+  "name": "Band 15 Attack",
+  "steps": null
+ },
+ "band_15_release": {
+  "name": "Band 15 Release",
+  "steps": null
+ },
+ "band_15_external_side_chain": {
+  "name": "Band 15 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_15_side_chain_filtering": {
+  "name": "Band 15 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_15_side_chain_low_frequency": {
+  "name": "Band 15 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_15_side_chain_high_frequency": {
+  "name": "Band 15 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_15_side_chain_audition": {
+  "name": "Band 15 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_15_spectral_enabled": {
+  "name": "Band 15 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_15_spectral_density": {
+  "name": "Band 15 Spectral Density",
+  "steps": null
+ },
+ "band_15_solo": {
+  "name": "Band 15 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_16_used": {
+  "name": "Band 16 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_16_enabled": {
+  "name": "Band 16 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_16_frequency": {
+  "name": "Band 16 Frequency",
+  "steps": null
+ },
+ "band_16_gain": {
+  "name": "Band 16 Gain",
+  "steps": null
+ },
+ "band_16_q": {
+  "name": "Band 16 Q",
+  "steps": null
+ },
+ "band_16_shape": {
+  "name": "Band 16 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_16_slope": {
+  "name": "Band 16 Slope",
+  "steps": null
+ },
+ "band_16_stereo_placement": {
+  "name": "Band 16 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_16_speakers": {
+  "name": "Band 16 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_16_dynamic_range": {
+  "name": "Band 16 Dynamic Range",
+  "steps": null
+ },
+ "band_16_dynamics_enabled": {
+  "name": "Band 16 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_16_dynamics_auto": {
+  "name": "Band 16 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_16_threshold": {
+  "name": "Band 16 Threshold",
+  "steps": null
+ },
+ "band_16_attack": {
+  "name": "Band 16 Attack",
+  "steps": null
+ },
+ "band_16_release": {
+  "name": "Band 16 Release",
+  "steps": null
+ },
+ "band_16_external_side_chain": {
+  "name": "Band 16 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_16_side_chain_filtering": {
+  "name": "Band 16 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_16_side_chain_low_frequency": {
+  "name": "Band 16 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_16_side_chain_high_frequency": {
+  "name": "Band 16 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_16_side_chain_audition": {
+  "name": "Band 16 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_16_spectral_enabled": {
+  "name": "Band 16 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_16_spectral_density": {
+  "name": "Band 16 Spectral Density",
+  "steps": null
+ },
+ "band_16_solo": {
+  "name": "Band 16 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_17_used": {
+  "name": "Band 17 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_17_enabled": {
+  "name": "Band 17 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_17_frequency": {
+  "name": "Band 17 Frequency",
+  "steps": null
+ },
+ "band_17_gain": {
+  "name": "Band 17 Gain",
+  "steps": null
+ },
+ "band_17_q": {
+  "name": "Band 17 Q",
+  "steps": null
+ },
+ "band_17_shape": {
+  "name": "Band 17 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_17_slope": {
+  "name": "Band 17 Slope",
+  "steps": null
+ },
+ "band_17_stereo_placement": {
+  "name": "Band 17 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_17_speakers": {
+  "name": "Band 17 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_17_dynamic_range": {
+  "name": "Band 17 Dynamic Range",
+  "steps": null
+ },
+ "band_17_dynamics_enabled": {
+  "name": "Band 17 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_17_dynamics_auto": {
+  "name": "Band 17 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_17_threshold": {
+  "name": "Band 17 Threshold",
+  "steps": null
+ },
+ "band_17_attack": {
+  "name": "Band 17 Attack",
+  "steps": null
+ },
+ "band_17_release": {
+  "name": "Band 17 Release",
+  "steps": null
+ },
+ "band_17_external_side_chain": {
+  "name": "Band 17 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_17_side_chain_filtering": {
+  "name": "Band 17 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_17_side_chain_low_frequency": {
+  "name": "Band 17 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_17_side_chain_high_frequency": {
+  "name": "Band 17 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_17_side_chain_audition": {
+  "name": "Band 17 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_17_spectral_enabled": {
+  "name": "Band 17 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_17_spectral_density": {
+  "name": "Band 17 Spectral Density",
+  "steps": null
+ },
+ "band_17_solo": {
+  "name": "Band 17 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_18_used": {
+  "name": "Band 18 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_18_enabled": {
+  "name": "Band 18 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_18_frequency": {
+  "name": "Band 18 Frequency",
+  "steps": null
+ },
+ "band_18_gain": {
+  "name": "Band 18 Gain",
+  "steps": null
+ },
+ "band_18_q": {
+  "name": "Band 18 Q",
+  "steps": null
+ },
+ "band_18_shape": {
+  "name": "Band 18 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_18_slope": {
+  "name": "Band 18 Slope",
+  "steps": null
+ },
+ "band_18_stereo_placement": {
+  "name": "Band 18 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_18_speakers": {
+  "name": "Band 18 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_18_dynamic_range": {
+  "name": "Band 18 Dynamic Range",
+  "steps": null
+ },
+ "band_18_dynamics_enabled": {
+  "name": "Band 18 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_18_dynamics_auto": {
+  "name": "Band 18 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_18_threshold": {
+  "name": "Band 18 Threshold",
+  "steps": null
+ },
+ "band_18_attack": {
+  "name": "Band 18 Attack",
+  "steps": null
+ },
+ "band_18_release": {
+  "name": "Band 18 Release",
+  "steps": null
+ },
+ "band_18_external_side_chain": {
+  "name": "Band 18 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_18_side_chain_filtering": {
+  "name": "Band 18 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_18_side_chain_low_frequency": {
+  "name": "Band 18 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_18_side_chain_high_frequency": {
+  "name": "Band 18 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_18_side_chain_audition": {
+  "name": "Band 18 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_18_spectral_enabled": {
+  "name": "Band 18 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_18_spectral_density": {
+  "name": "Band 18 Spectral Density",
+  "steps": null
+ },
+ "band_18_solo": {
+  "name": "Band 18 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_19_used": {
+  "name": "Band 19 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_19_enabled": {
+  "name": "Band 19 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_19_frequency": {
+  "name": "Band 19 Frequency",
+  "steps": null
+ },
+ "band_19_gain": {
+  "name": "Band 19 Gain",
+  "steps": null
+ },
+ "band_19_q": {
+  "name": "Band 19 Q",
+  "steps": null
+ },
+ "band_19_shape": {
+  "name": "Band 19 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_19_slope": {
+  "name": "Band 19 Slope",
+  "steps": null
+ },
+ "band_19_stereo_placement": {
+  "name": "Band 19 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_19_speakers": {
+  "name": "Band 19 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_19_dynamic_range": {
+  "name": "Band 19 Dynamic Range",
+  "steps": null
+ },
+ "band_19_dynamics_enabled": {
+  "name": "Band 19 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_19_dynamics_auto": {
+  "name": "Band 19 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_19_threshold": {
+  "name": "Band 19 Threshold",
+  "steps": null
+ },
+ "band_19_attack": {
+  "name": "Band 19 Attack",
+  "steps": null
+ },
+ "band_19_release": {
+  "name": "Band 19 Release",
+  "steps": null
+ },
+ "band_19_external_side_chain": {
+  "name": "Band 19 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_19_side_chain_filtering": {
+  "name": "Band 19 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_19_side_chain_low_frequency": {
+  "name": "Band 19 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_19_side_chain_high_frequency": {
+  "name": "Band 19 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_19_side_chain_audition": {
+  "name": "Band 19 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_19_spectral_enabled": {
+  "name": "Band 19 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_19_spectral_density": {
+  "name": "Band 19 Spectral Density",
+  "steps": null
+ },
+ "band_19_solo": {
+  "name": "Band 19 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_20_used": {
+  "name": "Band 20 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_20_enabled": {
+  "name": "Band 20 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_20_frequency": {
+  "name": "Band 20 Frequency",
+  "steps": null
+ },
+ "band_20_gain": {
+  "name": "Band 20 Gain",
+  "steps": null
+ },
+ "band_20_q": {
+  "name": "Band 20 Q",
+  "steps": null
+ },
+ "band_20_shape": {
+  "name": "Band 20 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_20_slope": {
+  "name": "Band 20 Slope",
+  "steps": null
+ },
+ "band_20_stereo_placement": {
+  "name": "Band 20 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_20_speakers": {
+  "name": "Band 20 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_20_dynamic_range": {
+  "name": "Band 20 Dynamic Range",
+  "steps": null
+ },
+ "band_20_dynamics_enabled": {
+  "name": "Band 20 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_20_dynamics_auto": {
+  "name": "Band 20 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_20_threshold": {
+  "name": "Band 20 Threshold",
+  "steps": null
+ },
+ "band_20_attack": {
+  "name": "Band 20 Attack",
+  "steps": null
+ },
+ "band_20_release": {
+  "name": "Band 20 Release",
+  "steps": null
+ },
+ "band_20_external_side_chain": {
+  "name": "Band 20 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_20_side_chain_filtering": {
+  "name": "Band 20 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_20_side_chain_low_frequency": {
+  "name": "Band 20 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_20_side_chain_high_frequency": {
+  "name": "Band 20 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_20_side_chain_audition": {
+  "name": "Band 20 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_20_spectral_enabled": {
+  "name": "Band 20 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_20_spectral_density": {
+  "name": "Band 20 Spectral Density",
+  "steps": null
+ },
+ "band_20_solo": {
+  "name": "Band 20 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_21_used": {
+  "name": "Band 21 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_21_enabled": {
+  "name": "Band 21 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_21_frequency": {
+  "name": "Band 21 Frequency",
+  "steps": null
+ },
+ "band_21_gain": {
+  "name": "Band 21 Gain",
+  "steps": null
+ },
+ "band_21_q": {
+  "name": "Band 21 Q",
+  "steps": null
+ },
+ "band_21_shape": {
+  "name": "Band 21 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_21_slope": {
+  "name": "Band 21 Slope",
+  "steps": null
+ },
+ "band_21_stereo_placement": {
+  "name": "Band 21 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_21_speakers": {
+  "name": "Band 21 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_21_dynamic_range": {
+  "name": "Band 21 Dynamic Range",
+  "steps": null
+ },
+ "band_21_dynamics_enabled": {
+  "name": "Band 21 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_21_dynamics_auto": {
+  "name": "Band 21 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_21_threshold": {
+  "name": "Band 21 Threshold",
+  "steps": null
+ },
+ "band_21_attack": {
+  "name": "Band 21 Attack",
+  "steps": null
+ },
+ "band_21_release": {
+  "name": "Band 21 Release",
+  "steps": null
+ },
+ "band_21_external_side_chain": {
+  "name": "Band 21 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_21_side_chain_filtering": {
+  "name": "Band 21 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_21_side_chain_low_frequency": {
+  "name": "Band 21 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_21_side_chain_high_frequency": {
+  "name": "Band 21 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_21_side_chain_audition": {
+  "name": "Band 21 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_21_spectral_enabled": {
+  "name": "Band 21 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_21_spectral_density": {
+  "name": "Band 21 Spectral Density",
+  "steps": null
+ },
+ "band_21_solo": {
+  "name": "Band 21 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_22_used": {
+  "name": "Band 22 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_22_enabled": {
+  "name": "Band 22 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_22_frequency": {
+  "name": "Band 22 Frequency",
+  "steps": null
+ },
+ "band_22_gain": {
+  "name": "Band 22 Gain",
+  "steps": null
+ },
+ "band_22_q": {
+  "name": "Band 22 Q",
+  "steps": null
+ },
+ "band_22_shape": {
+  "name": "Band 22 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_22_slope": {
+  "name": "Band 22 Slope",
+  "steps": null
+ },
+ "band_22_stereo_placement": {
+  "name": "Band 22 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_22_speakers": {
+  "name": "Band 22 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_22_dynamic_range": {
+  "name": "Band 22 Dynamic Range",
+  "steps": null
+ },
+ "band_22_dynamics_enabled": {
+  "name": "Band 22 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_22_dynamics_auto": {
+  "name": "Band 22 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_22_threshold": {
+  "name": "Band 22 Threshold",
+  "steps": null
+ },
+ "band_22_attack": {
+  "name": "Band 22 Attack",
+  "steps": null
+ },
+ "band_22_release": {
+  "name": "Band 22 Release",
+  "steps": null
+ },
+ "band_22_external_side_chain": {
+  "name": "Band 22 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_22_side_chain_filtering": {
+  "name": "Band 22 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_22_side_chain_low_frequency": {
+  "name": "Band 22 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_22_side_chain_high_frequency": {
+  "name": "Band 22 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_22_side_chain_audition": {
+  "name": "Band 22 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_22_spectral_enabled": {
+  "name": "Band 22 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_22_spectral_density": {
+  "name": "Band 22 Spectral Density",
+  "steps": null
+ },
+ "band_22_solo": {
+  "name": "Band 22 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_23_used": {
+  "name": "Band 23 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_23_enabled": {
+  "name": "Band 23 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_23_frequency": {
+  "name": "Band 23 Frequency",
+  "steps": null
+ },
+ "band_23_gain": {
+  "name": "Band 23 Gain",
+  "steps": null
+ },
+ "band_23_q": {
+  "name": "Band 23 Q",
+  "steps": null
+ },
+ "band_23_shape": {
+  "name": "Band 23 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_23_slope": {
+  "name": "Band 23 Slope",
+  "steps": null
+ },
+ "band_23_stereo_placement": {
+  "name": "Band 23 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_23_speakers": {
+  "name": "Band 23 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_23_dynamic_range": {
+  "name": "Band 23 Dynamic Range",
+  "steps": null
+ },
+ "band_23_dynamics_enabled": {
+  "name": "Band 23 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_23_dynamics_auto": {
+  "name": "Band 23 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_23_threshold": {
+  "name": "Band 23 Threshold",
+  "steps": null
+ },
+ "band_23_attack": {
+  "name": "Band 23 Attack",
+  "steps": null
+ },
+ "band_23_release": {
+  "name": "Band 23 Release",
+  "steps": null
+ },
+ "band_23_external_side_chain": {
+  "name": "Band 23 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_23_side_chain_filtering": {
+  "name": "Band 23 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_23_side_chain_low_frequency": {
+  "name": "Band 23 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_23_side_chain_high_frequency": {
+  "name": "Band 23 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_23_side_chain_audition": {
+  "name": "Band 23 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_23_spectral_enabled": {
+  "name": "Band 23 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_23_spectral_density": {
+  "name": "Band 23 Spectral Density",
+  "steps": null
+ },
+ "band_23_solo": {
+  "name": "Band 23 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_24_used": {
+  "name": "Band 24 Used",
+  "steps": 2,
+  "choices": [
+   "Unused",
+   "Used"
+  ]
+ },
+ "band_24_enabled": {
+  "name": "Band 24 Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_24_frequency": {
+  "name": "Band 24 Frequency",
+  "steps": null
+ },
+ "band_24_gain": {
+  "name": "Band 24 Gain",
+  "steps": null
+ },
+ "band_24_q": {
+  "name": "Band 24 Q",
+  "steps": null
+ },
+ "band_24_shape": {
+  "name": "Band 24 Shape",
+  "steps": 10,
+  "choices": [
+   "Bell",
+   "Low Shelf",
+   "Low Cut",
+   "High Shelf",
+   "High Cut",
+   "Notch",
+   "Band Pass",
+   "Tilt Shelf",
+   "Flat Tilt",
+   "All Pass"
+  ]
+ },
+ "band_24_slope": {
+  "name": "Band 24 Slope",
+  "steps": null
+ },
+ "band_24_stereo_placement": {
+  "name": "Band 24 Stereo Placement",
+  "steps": 5,
+  "choices": [
+   "Left",
+   "Right",
+   "Stereo",
+   "Mid",
+   "Side"
+  ]
+ },
+ "band_24_speakers": {
+  "name": "Band 24 Speakers",
+  "steps": 15,
+  "choices": [
+   "All Speakers",
+   "All (excl. LFE)",
+   "LFE",
+   "Center",
+   "L/R (Front)",
+   "Lc/Rc (Front Center)",
+   "Lss/Rss (Surround Side)",
+   "Ls/Rs (Surround)",
+   "Lsr/Rsr (Surround Rear)",
+   "Cs or S (Center Surround)",
+   "Lts/Rts (Top Surround)",
+   "L/C/R (Front + Center)",
+   "Lw/Rw (Wide)",
+   "Ltf/Rtf (Top Surround Front)",
+   "Ltr/Rtr (Top Surround Rear)"
+  ]
+ },
+ "band_24_dynamic_range": {
+  "name": "Band 24 Dynamic Range",
+  "steps": null
+ },
+ "band_24_dynamics_enabled": {
+  "name": "Band 24 Dynamics Enabled",
+  "steps": 2,
+  "choices": [
+   "Dynamics Disabled",
+   "Dynamics Enabled"
+  ]
+ },
+ "band_24_dynamics_auto": {
+  "name": "Band 24 Dynamics Auto",
+  "steps": 2,
+  "choices": [
+   "Dynamics Auto",
+   "Dynamics Manual"
+  ]
+ },
+ "band_24_threshold": {
+  "name": "Band 24 Threshold",
+  "steps": null
+ },
+ "band_24_attack": {
+  "name": "Band 24 Attack",
+  "steps": null
+ },
+ "band_24_release": {
+  "name": "Band 24 Release",
+  "steps": null
+ },
+ "band_24_external_side_chain": {
+  "name": "Band 24 External Side Chain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_24_side_chain_filtering": {
+  "name": "Band 24 Side Chain Filtering",
+  "steps": 2,
+  "choices": [
+   "Band",
+   "Free"
+  ]
+ },
+ "band_24_side_chain_low_frequency": {
+  "name": "Band 24 Side Chain Low Frequency",
+  "steps": null
+ },
+ "band_24_side_chain_high_frequency": {
+  "name": "Band 24 Side Chain High Frequency",
+  "steps": null
+ },
+ "band_24_side_chain_audition": {
+  "name": "Band 24 Side Chain Audition",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_24_spectral_enabled": {
+  "name": "Band 24 Spectral Enabled",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "band_24_spectral_density": {
+  "name": "Band 24 Spectral Density",
+  "steps": null
+ },
+ "band_24_solo": {
+  "name": "Band 24 Solo",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "processing_mode": {
+  "name": "Processing Mode",
+  "steps": 3,
+  "choices": [
+   "Zero Latency",
+   "Natural Phase",
+   "Linear Phase"
+  ]
+ },
+ "processing_resolution": {
+  "name": "Processing Resolution",
+  "steps": 5,
+  "choices": [
+   "Low",
+   "Medium",
+   "High",
+   "Very High",
+   "Maximum"
+  ]
+ },
+ "character": {
+  "name": "Character",
+  "steps": 3,
+  "choices": [
+   "Clean",
+   "Subtle",
+   "Warm"
+  ]
+ },
+ "gain_scale": {
+  "name": "Gain Scale",
+  "steps": null
+ },
+ "output_level": {
+  "name": "Output Level",
+  "steps": null
+ },
+ "output_pan": {
+  "name": "Output Pan",
+  "steps": null
+ },
+ "output_pan_mode": {
+  "name": "Output Pan Mode",
+  "steps": 2,
+  "choices": [
+   "Left/Right",
+   "Mid/Side"
+  ]
+ },
+ "bypass": {
+  "name": "Bypass",
+  "steps": 2,
+  "choices": [
+   "Not Bypassed",
+   "Bypassed"
+  ]
+ },
+ "output_invert_phase": {
+  "name": "Output Invert Phase",
+  "steps": 2,
+  "choices": [
+   "Normal",
+   "Inverted"
+  ]
+ },
+ "auto_gain": {
+  "name": "Auto Gain",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "analyzer_show_pre_processing": {
+  "name": "Analyzer Show Pre-Processing",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "analyzer_show_post_processing": {
+  "name": "Analyzer Show Post-Processing",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "analyzer_show_external_spectrum": {
+  "name": "Analyzer Show External Spectrum",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "analyzer_external_spectrum": {
+  "name": "Analyzer External Spectrum",
+  "steps": 65538
+ },
+ "analyzer_range": {
+  "name": "Analyzer Range",
+  "steps": 3,
+  "choices": [
+   "60.0",
+   "90.0",
+   "120.0"
+  ]
+ },
+ "analyzer_resolution": {
+  "name": "Analyzer Resolution",
+  "steps": 4,
+  "choices": [
+   "Low",
+   "Medium",
+   "High",
+   "Maximum"
+  ]
+ },
+ "analyzer_speed": {
+  "name": "Analyzer Speed",
+  "steps": 5,
+  "choices": [
+   "Very Slow",
+   "Slow",
+   "Medium",
+   "Fast",
+   "Very Fast"
+  ]
+ },
+ "analyzer_tilt": {
+  "name": "Analyzer Tilt",
+  "steps": 5,
+  "choices": [
+   "0 dB/oct",
+   "1.5 dB/oct",
+   "3 dB/oct",
+   "4.5 dB/oct",
+   "6 dB/oct"
+  ]
+ },
+ "analyzer_freeze": {
+  "name": "Analyzer Freeze",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "analyzer_show_collisions": {
+  "name": "Analyzer Show Collisions",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "spectrum_grab": {
+  "name": "Spectrum Grab",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ },
+ "display_range": {
+  "name": "Display Range",
+  "steps": 4,
+  "choices": [
+   "3.0",
+   "6.0",
+   "12.0",
+   "30.0"
+  ]
+ },
+ "receive_midi": {
+  "name": "Receive Midi",
+  "steps": 2,
+  "choices": [
+   "True",
+   "False"
+  ]
+ },
+ "solo_gain": {
+  "name": "Solo Gain",
+  "steps": null
+ },
+ "host_bypass": {
+  "name": "Host Bypass",
+  "steps": 2,
+  "choices": [
+   "Not Bypassed",
+   "Bypassed"
+  ]
+ },
+ "internal": {
+  "name": "Internal",
+  "steps": null
+ },
+ "midi_cc": {
+  "name": "MIDI CC",
+  "steps": null
+ },
+ "pitch_bend": {
+  "name": "Pitch Bend",
+  "steps": null
+ },
+ "channel_pressure": {
+  "name": "Channel Pressure",
+  "steps": null
+ }
+}

@@ -1,0 +1,786 @@
+{
+    "id": "application/vnd.ableton.plugin-configuration",
+    "version": "1.0",
+    "device-id": "device:vst3:instr:abcdef01-9182-faeb-786c-6e4178414432?n=Addictive%20Drums%202",
+    "mpe-enabled": false,
+    "mpe-settings": {
+        "zone-type": 0,
+        "first-note-channel": 1,
+        "last-note-channel": 15
+    },
+    "groups": [
+        {
+            "name": "Default",
+            "parameters": [
+                {
+                    "name": "Kick Level",
+                    "id": 1692305706,
+                    "x-slot": 0,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Kick Filter Lo",
+                    "id": 18353649,
+                    "x-slot": 0,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Kick OH Level",
+                    "id": 1781024471,
+                    "x-slot": 0,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Kick RM Level",
+                    "id": 709555641,
+                    "x-slot": 0,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Kick PitchMain",
+                    "id": 1443776447,
+                    "x-slot": 1,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Snare Level",
+                    "id": 1203223165,
+                    "x-slot": 1,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Snare Filter Lo",
+                    "id": 109206980,
+                    "x-slot": 1,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Snare OH Level",
+                    "id": 52113572,
+                    "x-slot": 1,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Snare RM Level",
+                    "id": 1128128390,
+                    "x-slot": 2,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Snare PitchMain",
+                    "id": 1534629778,
+                    "x-slot": 2,
+                    "y-slot": 1
+                },
+                {
+                    "name": "HiHat Filter Hi",
+                    "id": 747550659,
+                    "x-slot": 2,
+                    "y-slot": 2
+                },
+                {
+                    "name": "HiHat Level",
+                    "id": 1431272830,
+                    "x-slot": 2,
+                    "y-slot": 3
+                },
+                {
+                    "name": "HiHat Filter Lo",
+                    "id": 747550789,
+                    "x-slot": 3,
+                    "y-slot": 0
+                },
+                {
+                    "name": "HiHat OH Level",
+                    "id": 1388904963,
+                    "x-slot": 3,
+                    "y-slot": 1
+                },
+                {
+                    "name": "HiHat RM Level",
+                    "id": 317436133,
+                    "x-slot": 3,
+                    "y-slot": 2
+                },
+                {
+                    "name": "HiHat PitchMain",
+                    "id": 25489939,
+                    "x-slot": 3,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Flex1 Filter Hi",
+                    "id": 1550061505,
+                    "x-slot": 4,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Flex1 Level",
+                    "id": 1360823420,
+                    "x-slot": 4,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Flex1 Filter Lo",
+                    "id": 1550061635,
+                    "x-slot": 4,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Flex1 OH Level",
+                    "id": 722055749,
+                    "x-slot": 4,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Flex1 RM Level",
+                    "id": 1798070567,
+                    "x-slot": 5,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Tom 1 Level",
+                    "id": 1060547015,
+                    "x-slot": 5,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Tom 1 Filter Lo",
+                    "id": 990156814,
+                    "x-slot": 5,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Tom 1 RM Level",
+                    "id": 533083132,
+                    "x-slot": 5,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Tom 2 Level",
+                    "id": 1948050696,
+                    "x-slot": 6,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Tom 2 Filter Lo",
+                    "id": 1340689103,
+                    "x-slot": 6,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Tom 2 RM Level",
+                    "id": 336569627,
+                    "x-slot": 6,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Tom 3 Level",
+                    "id": 688070729,
+                    "x-slot": 6,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Tom 3 Filter Lo",
+                    "id": 1691221392,
+                    "x-slot": 7,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Tom 3 RM Level",
+                    "id": 140056122,
+                    "x-slot": 7,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Tom 4 Level",
+                    "id": 1575574410,
+                    "x-slot": 7,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Tom 4 Filter Lo",
+                    "id": 2041753681,
+                    "x-slot": 7,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Tom 4 RM Level",
+                    "id": 2091026265,
+                    "x-slot": 8,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Cym 1 Level",
+                    "id": 1726297644,
+                    "x-slot": 8,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Cym 1 Filter Lo",
+                    "id": 370960883,
+                    "x-slot": 8,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Cym 1 RM Level",
+                    "id": 1898582391,
+                    "x-slot": 8,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Cym 1 PitchMain",
+                    "id": 1796383681,
+                    "x-slot": 9,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Cym 2 Level",
+                    "id": 466317677,
+                    "x-slot": 9,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Cym 2 Filter Lo",
+                    "id": 721493172,
+                    "x-slot": 9,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Cym 2 RM Level",
+                    "id": 1702068886,
+                    "x-slot": 9,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Cym 3 Level",
+                    "id": 1353821358,
+                    "x-slot": 10,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Cym 3 Filter Lo",
+                    "id": 1072025461,
+                    "x-slot": 10,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Cym 3 RM Level",
+                    "id": 1505555381,
+                    "x-slot": 10,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Cym 3 PitchMain",
+                    "id": 349964611,
+                    "x-slot": 10,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Ride1 Filter Hi",
+                    "id": 1818321250,
+                    "x-slot": 11,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Ride1 Level",
+                    "id": 620613277,
+                    "x-slot": 11,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Ride1 Filter Lo",
+                    "id": 1818321380,
+                    "x-slot": 11,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Ride1 RM Level",
+                    "id": 559798118,
+                    "x-slot": 11,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Ride1 PitchMain",
+                    "id": 1096260530,
+                    "x-slot": 12,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Flex2 Filter Hi",
+                    "id": 1900593794,
+                    "x-slot": 12,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Flex2 Level",
+                    "id": 100843453,
+                    "x-slot": 12,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Flex2 Filter Lo",
+                    "id": 1900593924,
+                    "x-slot": 12,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Flex2 OH Level",
+                    "id": 525542244,
+                    "x-slot": 13,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Flex2 RM Level",
+                    "id": 1601557062,
+                    "x-slot": 13,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Flex2 PitchMain",
+                    "id": 1178533074,
+                    "x-slot": 13,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Flex3 Level",
+                    "id": 988347134,
+                    "x-slot": 13,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Flex3 Filter Lo",
+                    "id": 103642565,
+                    "x-slot": 14,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Flex3 OH Level",
+                    "id": 329028739,
+                    "x-slot": 14,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Flex3 RM Level",
+                    "id": 1405043557,
+                    "x-slot": 14,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Ch Kick Level",
+                    "id": 233489317,
+                    "x-slot": 14,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Ch HiHat Pan",
+                    "id": 1692980028,
+                    "x-slot": 15,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Ch HiHat Level",
+                    "id": 1305121379,
+                    "x-slot": 15,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Ch Bus HiFlt",
+                    "id": 995248114,
+                    "x-slot": 15,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Ch Bus Level",
+                    "id": 998868937,
+                    "x-slot": 15,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Ch Bus LoFlt",
+                    "id": 999120944,
+                    "x-slot": 16,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Ch Room Level",
+                    "id": 2111964794,
+                    "x-slot": 16,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Ch Tom 3 Pan",
+                    "id": 2049748167,
+                    "x-slot": 16,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Ch Tom 3 Level",
+                    "id": 561919278,
+                    "x-slot": 16,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Ch Flex1 Level",
+                    "id": 1234671969,
+                    "x-slot": 17,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Ch Master LoFlt",
+                    "id": 56151144,
+                    "x-slot": 17,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Ch Master Level",
+                    "id": 55899137,
+                    "x-slot": 17,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Ch Tom 4 Pan",
+                    "id": 2050671688,
+                    "x-slot": 17,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Ch Tom 1 Pan",
+                    "id": 2047901125,
+                    "x-slot": 18,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Ch Tom 2 Pan",
+                    "id": 2048824646,
+                    "x-slot": 18,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Ch Send 2 Pan",
+                    "id": 1643614098,
+                    "x-slot": 18,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Ch Send 2 Level",
+                    "id": 1109102905,
+                    "x-slot": 18,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Ch Send 2 Width",
+                    "id": 1119363963,
+                    "x-slot": 19,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Ch Send 1 Pan",
+                    "id": 1642690577,
+                    "x-slot": 19,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Ch Send 1 Level",
+                    "id": 221599224,
+                    "x-slot": 19,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Ch Send 1 Width",
+                    "id": 231860282,
+                    "x-slot": 19,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Kick RM Width",
+                    "id": 719816699,
+                    "x-slot": 20,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Kick OH Width",
+                    "id": 1791285529,
+                    "x-slot": 20,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Snare Filter Hi",
+                    "id": 109206850,
+                    "x-slot": 20,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Snare RM Width",
+                    "id": 1138389448,
+                    "x-slot": 20,
+                    "y-slot": 3
+                },
+                {
+                    "name": "HiHat RM Width",
+                    "id": 327697191,
+                    "x-slot": 21,
+                    "y-slot": 0
+                },
+                {
+                    "name": "HiHat RM Pan",
+                    "id": 1566812734,
+                    "x-slot": 21,
+                    "y-slot": 1
+                },
+                {
+                    "name": "HiHat OH Pan",
+                    "id": 1476307676,
+                    "x-slot": 21,
+                    "y-slot": 2
+                },
+                {
+                    "name": "HiHat OH Width",
+                    "id": 1399166021,
+                    "x-slot": 21,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Flex1 RM Width",
+                    "id": 1808331625,
+                    "x-slot": 22,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Flex1 PitchOhRm",
+                    "id": 828066380,
+                    "x-slot": 22,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Flex1 PitchMain",
+                    "id": 828000785,
+                    "x-slot": 22,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Flex1 OH Width",
+                    "id": 732316807,
+                    "x-slot": 22,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Tom 1 OH Pan",
+                    "id": 721225651,
+                    "x-slot": 23,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Tom 1 OH Level",
+                    "id": 1604551962,
+                    "x-slot": 23,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Tom 1 OH Width",
+                    "id": 1614813020,
+                    "x-slot": 23,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Tom 2 OH Pan",
+                    "id": 316552338,
+                    "x-slot": 23,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Tom 2 OH Level",
+                    "id": 1408038457,
+                    "x-slot": 24,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Tom 2 OH Width",
+                    "id": 1418299515,
+                    "x-slot": 24,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Tom 3 OH Pan",
+                    "id": 2059362673,
+                    "x-slot": 24,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Tom 3 OH Level",
+                    "id": 1211524952,
+                    "x-slot": 24,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Tom 3 OH Width",
+                    "id": 1221786010,
+                    "x-slot": 25,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Tom 4 OH Pan",
+                    "id": 1654689360,
+                    "x-slot": 25,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Tom 4 OH Level",
+                    "id": 1015011447,
+                    "x-slot": 25,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Tom 4 OH Width",
+                    "id": 1025272505,
+                    "x-slot": 25,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Cym 1 Filter Hi",
+                    "id": 370960753,
+                    "x-slot": 26,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Cym 1 OH Level",
+                    "id": 822567573,
+                    "x-slot": 26,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Cym 1 OH Width",
+                    "id": 832828631,
+                    "x-slot": 26,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Cym 2 OH Level",
+                    "id": 626054068,
+                    "x-slot": 26,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Cym 2 PitchMain",
+                    "id": 2146915970,
+                    "x-slot": 27,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Cym 2 OH Width",
+                    "id": 636315126,
+                    "x-slot": 27,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Cym 3 Filter Hi",
+                    "id": 1072025331,
+                    "x-slot": 27,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Cym 3 OH Level",
+                    "id": 429540563,
+                    "x-slot": 27,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Cym 3 OH Width",
+                    "id": 439801621,
+                    "x-slot": 28,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Ride1 OH Level",
+                    "id": 1631266948,
+                    "x-slot": 28,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Ride1 OH Width",
+                    "id": 1641528006,
+                    "x-slot": 28,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Flex2 RM Width",
+                    "id": 1611818120,
+                    "x-slot": 28,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Flex2 OH Width",
+                    "id": 535803302,
+                    "x-slot": 29,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Cym 4 Filter Hi",
+                    "id": 1422557620,
+                    "x-slot": 29,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Cym 4 Filter Lo",
+                    "id": 1422557750,
+                    "x-slot": 29,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Cym 4 OH Level",
+                    "id": 233027058,
+                    "x-slot": 29,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Cym 4 RM Level",
+                    "id": 1309041876,
+                    "x-slot": 30,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Cym 4 PitchMain",
+                    "id": 700496900,
+                    "x-slot": 30,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Cym 4 OH Width",
+                    "id": 243288116,
+                    "x-slot": 30,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Ch Flex2 Level",
+                    "id": 2122175650,
+                    "x-slot": 30,
+                    "y-slot": 3
+                },
+                {
+                    "name": "Ch Tom 4 Level",
+                    "id": 1449422959,
+                    "x-slot": 31,
+                    "y-slot": 0
+                },
+                {
+                    "name": "Ch OH Level",
+                    "id": 1752555416,
+                    "x-slot": 31,
+                    "y-slot": 1
+                },
+                {
+                    "name": "Ch Tom 1 Level",
+                    "id": 934395564,
+                    "x-slot": 31,
+                    "y-slot": 2
+                },
+                {
+                    "name": "Ch Tom 2 Level",
+                    "id": 1821899245,
+                    "x-slot": 31,
+                    "y-slot": 3
+                }
+            ]
+        }
+    ]
+}

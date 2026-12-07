@@ -349,3 +349,77 @@ The load call returns before the device exists (its device list is empty): re-re
 `get_track_info`. Scaling is not linear (decay 0.019 = 2.00 s, HiCut 0.53 = 8000 Hz):
 bisect on the display value and read it back. If a plug-in exposes too few parameters,
 it needs **Configure** in Live's device header (see the Configure'd VST note above).
+
+## Big plug-ins: install a default configuration instead of clicking Configure (2026-12-06)
+
+MiniFreak V, Pro-Q 4, Saturn 2 and Addictive Drums 2 expose only `Device On` when freshly
+loaded: hundreds of parameters, so Live waits for Configure. A Configure'd list is lost on
+reopen unless the *set* is saved; an Arturia preset keeps the sound but not the list.
+Live's "Save as Default Configuration" writes `User Library/Defaults/Plug-In
+Configurations/VST3s/<Vendor>/<Plugin>/Default.appc`: JSON `{device-id, groups[0].parameters:
+[{name, id, x-slot, y-slot}]}`, read at every load. We write that file ourselves
+(`tools/plugin_config.py`, configs in `docs/plugins/configs/`). Traps found:
+- Live ignores a plug-in folder it did not create: do the menu once by hand, then overwrite.
+- VST3 `id` = the plug-in's ParamID (`tools/vst3_params.py` reads it through the factory;
+  Addictive Drums 2 uses hashes and reports none, so take its ids from a Live-written file).
+  device-id = `device:vst3:<instr|audiofx>:<Audio Module Class UID>?n=<name>`.
+- Ids the plug-in does not flag automatable are dropped silently (Pro-Q/Saturn Processing
+  Mode, MiniFreak voice Hold). Max 128.
+- Prefer VST3: the VST2 MiniFreak displays raw numbers (`0.69`), VST3 shows `Destroy`, `1/4d`.
+- Loading a plug-in in a Python process (pedalboard, ctypes) works for listing, but tearing
+  it down crashes Python with a macOS dialog: exit with `os._exit`. MiniFreak renders
+  silence offline, so it cannot be calibrated outside Live.
+Sheets with mappings per plug-in: `docs/plugins/`.
+
+## Addictive Drums 2: keymap and pattern rules (2026-12-06)
+
+Full keymap and rules: `docs/plugins/addictive-drums-2.md` (from XLN's official keymap). The ones
+that cost us before:
+
+- Live names 60 C3, so the **AD2 kick is 36 = C1**. **60 (C3) is the Ride 1 tip**: a kick
+  file at C3 plays the ride.
+- **49 is a closed hi-hat**. The crashes are 77 and 79. DEVELOPMENT.md used to call 60 "C4,
+  kick trigger": fixed.
+- Check which project and track the notes go to before applying a convention. Only
+  time_do_not_travel puts the kick at C3, on separate KICK tracks that are not AD2. On
+  2026-11-04 a "hypnolove" AD2-only track got NOKICK files and lost its kick.
+- Sketches go in one clip, kick included. For the mix, split into NOKICK plus a kick-only clip
+  at 36.
+- Kits leave slots empty (Tape 808 Dry: Ride 2, Cym 4-6, Flexi 2-3). Play a keymap test
+  before judging a pattern.
+
+## Sound design over MCP: what the Rhodes / AD2 / 808 session taught (2026-12-06)
+
+Recipes and mappings are in `docs/plugins/`. Traps that cost time:
+
+- **Capture sync.** Fire the empty record slot *first*. Wait one bar (about 2.3 s at 120 BPM),
+  then fire the source clip.
+  - Firing both in one go started the recording a bar late. A one-note-per-piece keymap test then
+    looked like an octave-shifted kit.
+  - Stop every clip on the source track first: a held or looping note leaks into the start.
+  - Put the loudest note first, so the analysis can align on the first onset.
+- **Capture input.** Use the source track with channel `Post FX`. Use `Post Mixer` to include the
+  fader, or `Resampling` for the master. All three are set with `set_track_input_routing`.
+  Unsaved-set takes land in `~/Music/Ableton/Live Recordings/<date> Temp Project/Samples/Recorded/`.
+- **Bipolar MiniFreak values.** `Osc Coarse` and every `Mod r:c` amount have their zero at **0.5**.
+  - Writing 0 means "minimum": for Coarse that is −4 octaves, for a mod amount −100 %.
+  - Coarse: v = 0.5 + semitones / 96, so 0.625 = +12 st, measured.
+- **MiniFreak Two Op. FM ratio** is continuous: 0.24 = 1:1, 0.5 = 2:1, 0.2 = 0.9 (inharmonic).
+  Measure it by capture: the display only shows 0–1.
+- **808 pitch punch** = CycEnv → Pitch (`Mod 1:1`), Rise 0, Hold 0. `Fall` is very sensitive:
+  - 0.15 does nothing audible;
+  - 0.18–0.2 gives a short, round drop;
+  - more than that leaves the note sharp for 200 ms.
+- **Saturn bands cannot be created over MCP.** Once the user adds them in the window, they are all
+  drivable. Count them by the crossovers: the real ones hold values, the rest read 40 Hz.
+- **Racks.** After the user groups a chain (Cmd+G) and saves it, the track holds one rack device.
+  `get_device_parameters` on it returns the rack, not the plug-ins inside. Add mix EQs after the
+  rack.
+- **"The bass doesn't take its place"** was mostly level plus masking:
+  - the bass was as loud as the drums;
+  - the mix had 6 dB too much at 125–250 Hz compared with the reference.
+  - Fix: bass fader +2 dB, longer notes, +3 dB at 700 Hz on the bass, −3 dB at 150 Hz on the bass,
+    and EQs on the Rhodes (HPF 150 Hz, −3 dB at 250 Hz) and the drums (−2.5 dB at 150 Hz).
+- **Measure against the user's own reference before tuning by guesswork.** Measure note range,
+  harmonics per note, note length and the mix's octave balance. Comparing harmonics note by
+  note told us more than a single spectrum did.

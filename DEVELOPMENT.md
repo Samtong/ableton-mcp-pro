@@ -233,7 +233,7 @@ Notes are added with `add_notes_to_clip`:
 }
 ```
 
-- `pitch`: MIDI note number (C1=24, C2=36, C3=48, C4=60, G1=31, G2=43)
+- `pitch`: MIDI note number, named the way **Live** names it: **60 = C3**, so C1 = 36, C2 = 48, C4 = 72, G1 = 43. (Other software calls 60 "C4"; mixing the two shifts every name by an octave.) Give pitches as MIDI number + Live name.
 - `start_time`: position in beats from clip start
 - `duration`: length in beats
 - `velocity`: 0–127
@@ -242,11 +242,11 @@ Notes are added with `add_notes_to_clip`:
 
 | Note | MIDI | Use |
 |------|------|-----|
-| C1   | 24   | Sub bass root |
-| G1   | 31   | Sub bass fifth |
-| C2   | 36   | Bass root |
-| C3   | 48   | Mid bass |
-| C4   | 60   | Middle C / kick trigger |
+| C0   | 24   | Sub bass root (32.7 Hz) |
+| G0   | 31   | Sub bass fifth |
+| C1   | 36   | Bass root (65.4 Hz); **Addictive Drums 2 kick** |
+| C2   | 48   | Mid bass |
+| C3   | 60   | Live's middle C (261.6 Hz); on Addictive Drums 2 this is the **Ride 1 tip**, not the kick |
 
 DS instruments (DS Kick, DS Snare, etc.) respond to any MIDI note — pitch 60 works fine for triggering them.
 

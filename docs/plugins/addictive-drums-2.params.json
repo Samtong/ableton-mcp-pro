@@ -1,0 +1,1238 @@
+{
+ "kick_solo": {
+  "name": "Kick Solo",
+  "steps": null
+ },
+ "kick_mute": {
+  "name": "Kick Mute",
+  "steps": null
+ },
+ "kick_level": {
+  "name": "Kick Level",
+  "steps": null
+ },
+ "kick_oh_level": {
+  "name": "Kick OH Level",
+  "steps": null
+ },
+ "kick_oh_pan": {
+  "name": "Kick OH Pan",
+  "steps": null
+ },
+ "kick_oh_width": {
+  "name": "Kick OH Width",
+  "steps": null
+ },
+ "kick_rm_level": {
+  "name": "Kick RM Level",
+  "steps": null
+ },
+ "kick_rm_pan": {
+  "name": "Kick RM Pan",
+  "steps": null
+ },
+ "kick_rm_width": {
+  "name": "Kick RM Width",
+  "steps": null
+ },
+ "kick_pitchmain": {
+  "name": "Kick PitchMain",
+  "steps": null
+ },
+ "kick_pitchohrm": {
+  "name": "Kick PitchOhRm",
+  "steps": null
+ },
+ "kick_filter_lo": {
+  "name": "Kick Filter Lo",
+  "steps": null
+ },
+ "kick_filter_hi": {
+  "name": "Kick Filter Hi",
+  "steps": null
+ },
+ "snare_solo": {
+  "name": "Snare Solo",
+  "steps": null
+ },
+ "snare_mute": {
+  "name": "Snare Mute",
+  "steps": null
+ },
+ "snare_level": {
+  "name": "Snare Level",
+  "steps": null
+ },
+ "snare_oh_level": {
+  "name": "Snare OH Level",
+  "steps": null
+ },
+ "snare_oh_pan": {
+  "name": "Snare OH Pan",
+  "steps": null
+ },
+ "snare_oh_width": {
+  "name": "Snare OH Width",
+  "steps": null
+ },
+ "snare_rm_level": {
+  "name": "Snare RM Level",
+  "steps": null
+ },
+ "snare_rm_pan": {
+  "name": "Snare RM Pan",
+  "steps": null
+ },
+ "snare_rm_width": {
+  "name": "Snare RM Width",
+  "steps": null
+ },
+ "snare_pitchmain": {
+  "name": "Snare PitchMain",
+  "steps": null
+ },
+ "snare_pitchohrm": {
+  "name": "Snare PitchOhRm",
+  "steps": null
+ },
+ "snare_filter_lo": {
+  "name": "Snare Filter Lo",
+  "steps": null
+ },
+ "snare_filter_hi": {
+  "name": "Snare Filter Hi",
+  "steps": null
+ },
+ "hihat_solo": {
+  "name": "HiHat Solo",
+  "steps": null
+ },
+ "hihat_mute": {
+  "name": "HiHat Mute",
+  "steps": null
+ },
+ "hihat_level": {
+  "name": "HiHat Level",
+  "steps": null
+ },
+ "hihat_oh_level": {
+  "name": "HiHat OH Level",
+  "steps": null
+ },
+ "hihat_oh_pan": {
+  "name": "HiHat OH Pan",
+  "steps": null
+ },
+ "hihat_oh_width": {
+  "name": "HiHat OH Width",
+  "steps": null
+ },
+ "hihat_rm_level": {
+  "name": "HiHat RM Level",
+  "steps": null
+ },
+ "hihat_rm_pan": {
+  "name": "HiHat RM Pan",
+  "steps": null
+ },
+ "hihat_rm_width": {
+  "name": "HiHat RM Width",
+  "steps": null
+ },
+ "hihat_pitchmain": {
+  "name": "HiHat PitchMain",
+  "steps": null
+ },
+ "hihat_pitchohrm": {
+  "name": "HiHat PitchOhRm",
+  "steps": null
+ },
+ "hihat_filter_lo": {
+  "name": "HiHat Filter Lo",
+  "steps": null
+ },
+ "hihat_filter_hi": {
+  "name": "HiHat Filter Hi",
+  "steps": null
+ },
+ "tom_1_solo": {
+  "name": "Tom 1 Solo",
+  "steps": null
+ },
+ "tom_1_mute": {
+  "name": "Tom 1 Mute",
+  "steps": null
+ },
+ "tom_1_level": {
+  "name": "Tom 1 Level",
+  "steps": null
+ },
+ "tom_1_oh_level": {
+  "name": "Tom 1 OH Level",
+  "steps": null
+ },
+ "tom_1_oh_pan": {
+  "name": "Tom 1 OH Pan",
+  "steps": null
+ },
+ "tom_1_oh_width": {
+  "name": "Tom 1 OH Width",
+  "steps": null
+ },
+ "tom_1_rm_level": {
+  "name": "Tom 1 RM Level",
+  "steps": null
+ },
+ "tom_1_rm_pan": {
+  "name": "Tom 1 RM Pan",
+  "steps": null
+ },
+ "tom_1_rm_width": {
+  "name": "Tom 1 RM Width",
+  "steps": null
+ },
+ "tom_1_pitchmain": {
+  "name": "Tom 1 PitchMain",
+  "steps": null
+ },
+ "tom_1_pitchohrm": {
+  "name": "Tom 1 PitchOhRm",
+  "steps": null
+ },
+ "tom_1_filter_lo": {
+  "name": "Tom 1 Filter Lo",
+  "steps": null
+ },
+ "tom_1_filter_hi": {
+  "name": "Tom 1 Filter Hi",
+  "steps": null
+ },
+ "tom_2_solo": {
+  "name": "Tom 2 Solo",
+  "steps": null
+ },
+ "tom_2_mute": {
+  "name": "Tom 2 Mute",
+  "steps": null
+ },
+ "tom_2_level": {
+  "name": "Tom 2 Level",
+  "steps": null
+ },
+ "tom_2_oh_level": {
+  "name": "Tom 2 OH Level",
+  "steps": null
+ },
+ "tom_2_oh_pan": {
+  "name": "Tom 2 OH Pan",
+  "steps": null
+ },
+ "tom_2_oh_width": {
+  "name": "Tom 2 OH Width",
+  "steps": null
+ },
+ "tom_2_rm_level": {
+  "name": "Tom 2 RM Level",
+  "steps": null
+ },
+ "tom_2_rm_pan": {
+  "name": "Tom 2 RM Pan",
+  "steps": null
+ },
+ "tom_2_rm_width": {
+  "name": "Tom 2 RM Width",
+  "steps": null
+ },
+ "tom_2_pitchmain": {
+  "name": "Tom 2 PitchMain",
+  "steps": null
+ },
+ "tom_2_pitchohrm": {
+  "name": "Tom 2 PitchOhRm",
+  "steps": null
+ },
+ "tom_2_filter_lo": {
+  "name": "Tom 2 Filter Lo",
+  "steps": null
+ },
+ "tom_2_filter_hi": {
+  "name": "Tom 2 Filter Hi",
+  "steps": null
+ },
+ "tom_3_solo": {
+  "name": "Tom 3 Solo",
+  "steps": null
+ },
+ "tom_3_mute": {
+  "name": "Tom 3 Mute",
+  "steps": null
+ },
+ "tom_3_level": {
+  "name": "Tom 3 Level",
+  "steps": null
+ },
+ "tom_3_oh_level": {
+  "name": "Tom 3 OH Level",
+  "steps": null
+ },
+ "tom_3_oh_pan": {
+  "name": "Tom 3 OH Pan",
+  "steps": null
+ },
+ "tom_3_oh_width": {
+  "name": "Tom 3 OH Width",
+  "steps": null
+ },
+ "tom_3_rm_level": {
+  "name": "Tom 3 RM Level",
+  "steps": null
+ },
+ "tom_3_rm_pan": {
+  "name": "Tom 3 RM Pan",
+  "steps": null
+ },
+ "tom_3_rm_width": {
+  "name": "Tom 3 RM Width",
+  "steps": null
+ },
+ "tom_3_pitchmain": {
+  "name": "Tom 3 PitchMain",
+  "steps": null
+ },
+ "tom_3_pitchohrm": {
+  "name": "Tom 3 PitchOhRm",
+  "steps": null
+ },
+ "tom_3_filter_lo": {
+  "name": "Tom 3 Filter Lo",
+  "steps": null
+ },
+ "tom_3_filter_hi": {
+  "name": "Tom 3 Filter Hi",
+  "steps": null
+ },
+ "tom_4_solo": {
+  "name": "Tom 4 Solo",
+  "steps": null
+ },
+ "tom_4_mute": {
+  "name": "Tom 4 Mute",
+  "steps": null
+ },
+ "tom_4_level": {
+  "name": "Tom 4 Level",
+  "steps": null
+ },
+ "tom_4_oh_level": {
+  "name": "Tom 4 OH Level",
+  "steps": null
+ },
+ "tom_4_oh_pan": {
+  "name": "Tom 4 OH Pan",
+  "steps": null
+ },
+ "tom_4_oh_width": {
+  "name": "Tom 4 OH Width",
+  "steps": null
+ },
+ "tom_4_rm_level": {
+  "name": "Tom 4 RM Level",
+  "steps": null
+ },
+ "tom_4_rm_pan": {
+  "name": "Tom 4 RM Pan",
+  "steps": null
+ },
+ "tom_4_rm_width": {
+  "name": "Tom 4 RM Width",
+  "steps": null
+ },
+ "tom_4_pitchmain": {
+  "name": "Tom 4 PitchMain",
+  "steps": null
+ },
+ "tom_4_pitchohrm": {
+  "name": "Tom 4 PitchOhRm",
+  "steps": null
+ },
+ "tom_4_filter_lo": {
+  "name": "Tom 4 Filter Lo",
+  "steps": null
+ },
+ "tom_4_filter_hi": {
+  "name": "Tom 4 Filter Hi",
+  "steps": null
+ },
+ "cym_1_solo": {
+  "name": "Cym 1 Solo",
+  "steps": null
+ },
+ "cym_1_mute": {
+  "name": "Cym 1 Mute",
+  "steps": null
+ },
+ "cym_1_level": {
+  "name": "Cym 1 Level",
+  "steps": null
+ },
+ "cym_1_oh_level": {
+  "name": "Cym 1 OH Level",
+  "steps": null
+ },
+ "cym_1_oh_pan": {
+  "name": "Cym 1 OH Pan",
+  "steps": null
+ },
+ "cym_1_oh_width": {
+  "name": "Cym 1 OH Width",
+  "steps": null
+ },
+ "cym_1_rm_level": {
+  "name": "Cym 1 RM Level",
+  "steps": null
+ },
+ "cym_1_rm_pan": {
+  "name": "Cym 1 RM Pan",
+  "steps": null
+ },
+ "cym_1_rm_width": {
+  "name": "Cym 1 RM Width",
+  "steps": null
+ },
+ "cym_1_pitchmain": {
+  "name": "Cym 1 PitchMain",
+  "steps": null
+ },
+ "cym_1_pitchohrm": {
+  "name": "Cym 1 PitchOhRm",
+  "steps": null
+ },
+ "cym_1_filter_lo": {
+  "name": "Cym 1 Filter Lo",
+  "steps": null
+ },
+ "cym_1_filter_hi": {
+  "name": "Cym 1 Filter Hi",
+  "steps": null
+ },
+ "cym_2_solo": {
+  "name": "Cym 2 Solo",
+  "steps": null
+ },
+ "cym_2_mute": {
+  "name": "Cym 2 Mute",
+  "steps": null
+ },
+ "cym_2_level": {
+  "name": "Cym 2 Level",
+  "steps": null
+ },
+ "cym_2_oh_level": {
+  "name": "Cym 2 OH Level",
+  "steps": null
+ },
+ "cym_2_oh_pan": {
+  "name": "Cym 2 OH Pan",
+  "steps": null
+ },
+ "cym_2_oh_width": {
+  "name": "Cym 2 OH Width",
+  "steps": null
+ },
+ "cym_2_rm_level": {
+  "name": "Cym 2 RM Level",
+  "steps": null
+ },
+ "cym_2_rm_pan": {
+  "name": "Cym 2 RM Pan",
+  "steps": null
+ },
+ "cym_2_rm_width": {
+  "name": "Cym 2 RM Width",
+  "steps": null
+ },
+ "cym_2_pitchmain": {
+  "name": "Cym 2 PitchMain",
+  "steps": null
+ },
+ "cym_2_pitchohrm": {
+  "name": "Cym 2 PitchOhRm",
+  "steps": null
+ },
+ "cym_2_filter_lo": {
+  "name": "Cym 2 Filter Lo",
+  "steps": null
+ },
+ "cym_2_filter_hi": {
+  "name": "Cym 2 Filter Hi",
+  "steps": null
+ },
+ "cym_3_solo": {
+  "name": "Cym 3 Solo",
+  "steps": null
+ },
+ "cym_3_mute": {
+  "name": "Cym 3 Mute",
+  "steps": null
+ },
+ "cym_3_level": {
+  "name": "Cym 3 Level",
+  "steps": null
+ },
+ "cym_3_oh_level": {
+  "name": "Cym 3 OH Level",
+  "steps": null
+ },
+ "cym_3_oh_pan": {
+  "name": "Cym 3 OH Pan",
+  "steps": null
+ },
+ "cym_3_oh_width": {
+  "name": "Cym 3 OH Width",
+  "steps": null
+ },
+ "cym_3_rm_level": {
+  "name": "Cym 3 RM Level",
+  "steps": null
+ },
+ "cym_3_rm_pan": {
+  "name": "Cym 3 RM Pan",
+  "steps": null
+ },
+ "cym_3_rm_width": {
+  "name": "Cym 3 RM Width",
+  "steps": null
+ },
+ "cym_3_pitchmain": {
+  "name": "Cym 3 PitchMain",
+  "steps": null
+ },
+ "cym_3_pitchohrm": {
+  "name": "Cym 3 PitchOhRm",
+  "steps": null
+ },
+ "cym_3_filter_lo": {
+  "name": "Cym 3 Filter Lo",
+  "steps": null
+ },
+ "cym_3_filter_hi": {
+  "name": "Cym 3 Filter Hi",
+  "steps": null
+ },
+ "cym_4_solo": {
+  "name": "Cym 4 Solo",
+  "steps": null
+ },
+ "cym_4_mute": {
+  "name": "Cym 4 Mute",
+  "steps": null
+ },
+ "cym_4_level": {
+  "name": "Cym 4 Level",
+  "steps": null
+ },
+ "cym_4_oh_level": {
+  "name": "Cym 4 OH Level",
+  "steps": null
+ },
+ "cym_4_oh_pan": {
+  "name": "Cym 4 OH Pan",
+  "steps": null
+ },
+ "cym_4_oh_width": {
+  "name": "Cym 4 OH Width",
+  "steps": null
+ },
+ "cym_4_rm_level": {
+  "name": "Cym 4 RM Level",
+  "steps": null
+ },
+ "cym_4_rm_pan": {
+  "name": "Cym 4 RM Pan",
+  "steps": null
+ },
+ "cym_4_rm_width": {
+  "name": "Cym 4 RM Width",
+  "steps": null
+ },
+ "cym_4_pitchmain": {
+  "name": "Cym 4 PitchMain",
+  "steps": null
+ },
+ "cym_4_pitchohrm": {
+  "name": "Cym 4 PitchOhRm",
+  "steps": null
+ },
+ "cym_4_filter_lo": {
+  "name": "Cym 4 Filter Lo",
+  "steps": null
+ },
+ "cym_4_filter_hi": {
+  "name": "Cym 4 Filter Hi",
+  "steps": null
+ },
+ "cym_5_solo": {
+  "name": "Cym 5 Solo",
+  "steps": null
+ },
+ "cym_5_mute": {
+  "name": "Cym 5 Mute",
+  "steps": null
+ },
+ "cym_5_level": {
+  "name": "Cym 5 Level",
+  "steps": null
+ },
+ "cym_5_oh_level": {
+  "name": "Cym 5 OH Level",
+  "steps": null
+ },
+ "cym_5_oh_pan": {
+  "name": "Cym 5 OH Pan",
+  "steps": null
+ },
+ "cym_5_oh_width": {
+  "name": "Cym 5 OH Width",
+  "steps": null
+ },
+ "cym_5_rm_level": {
+  "name": "Cym 5 RM Level",
+  "steps": null
+ },
+ "cym_5_rm_pan": {
+  "name": "Cym 5 RM Pan",
+  "steps": null
+ },
+ "cym_5_rm_width": {
+  "name": "Cym 5 RM Width",
+  "steps": null
+ },
+ "cym_5_pitchmain": {
+  "name": "Cym 5 PitchMain",
+  "steps": null
+ },
+ "cym_5_pitchohrm": {
+  "name": "Cym 5 PitchOhRm",
+  "steps": null
+ },
+ "cym_5_filter_lo": {
+  "name": "Cym 5 Filter Lo",
+  "steps": null
+ },
+ "cym_5_filter_hi": {
+  "name": "Cym 5 Filter Hi",
+  "steps": null
+ },
+ "cym_6_solo": {
+  "name": "Cym 6 Solo",
+  "steps": null
+ },
+ "cym_6_mute": {
+  "name": "Cym 6 Mute",
+  "steps": null
+ },
+ "cym_6_level": {
+  "name": "Cym 6 Level",
+  "steps": null
+ },
+ "cym_6_oh_level": {
+  "name": "Cym 6 OH Level",
+  "steps": null
+ },
+ "cym_6_oh_pan": {
+  "name": "Cym 6 OH Pan",
+  "steps": null
+ },
+ "cym_6_oh_width": {
+  "name": "Cym 6 OH Width",
+  "steps": null
+ },
+ "cym_6_rm_level": {
+  "name": "Cym 6 RM Level",
+  "steps": null
+ },
+ "cym_6_rm_pan": {
+  "name": "Cym 6 RM Pan",
+  "steps": null
+ },
+ "cym_6_rm_width": {
+  "name": "Cym 6 RM Width",
+  "steps": null
+ },
+ "cym_6_pitchmain": {
+  "name": "Cym 6 PitchMain",
+  "steps": null
+ },
+ "cym_6_pitchohrm": {
+  "name": "Cym 6 PitchOhRm",
+  "steps": null
+ },
+ "cym_6_filter_lo": {
+  "name": "Cym 6 Filter Lo",
+  "steps": null
+ },
+ "cym_6_filter_hi": {
+  "name": "Cym 6 Filter Hi",
+  "steps": null
+ },
+ "ride1_solo": {
+  "name": "Ride1 Solo",
+  "steps": null
+ },
+ "ride1_mute": {
+  "name": "Ride1 Mute",
+  "steps": null
+ },
+ "ride1_level": {
+  "name": "Ride1 Level",
+  "steps": null
+ },
+ "ride1_oh_level": {
+  "name": "Ride1 OH Level",
+  "steps": null
+ },
+ "ride1_oh_pan": {
+  "name": "Ride1 OH Pan",
+  "steps": null
+ },
+ "ride1_oh_width": {
+  "name": "Ride1 OH Width",
+  "steps": null
+ },
+ "ride1_rm_level": {
+  "name": "Ride1 RM Level",
+  "steps": null
+ },
+ "ride1_rm_pan": {
+  "name": "Ride1 RM Pan",
+  "steps": null
+ },
+ "ride1_rm_width": {
+  "name": "Ride1 RM Width",
+  "steps": null
+ },
+ "ride1_pitchmain": {
+  "name": "Ride1 PitchMain",
+  "steps": null
+ },
+ "ride1_pitchohrm": {
+  "name": "Ride1 PitchOhRm",
+  "steps": null
+ },
+ "ride1_filter_lo": {
+  "name": "Ride1 Filter Lo",
+  "steps": null
+ },
+ "ride1_filter_hi": {
+  "name": "Ride1 Filter Hi",
+  "steps": null
+ },
+ "ride2_solo": {
+  "name": "Ride2 Solo",
+  "steps": null
+ },
+ "ride2_mute": {
+  "name": "Ride2 Mute",
+  "steps": null
+ },
+ "ride2_level": {
+  "name": "Ride2 Level",
+  "steps": null
+ },
+ "ride2_oh_level": {
+  "name": "Ride2 OH Level",
+  "steps": null
+ },
+ "ride2_oh_pan": {
+  "name": "Ride2 OH Pan",
+  "steps": null
+ },
+ "ride2_oh_width": {
+  "name": "Ride2 OH Width",
+  "steps": null
+ },
+ "ride2_rm_level": {
+  "name": "Ride2 RM Level",
+  "steps": null
+ },
+ "ride2_rm_pan": {
+  "name": "Ride2 RM Pan",
+  "steps": null
+ },
+ "ride2_rm_width": {
+  "name": "Ride2 RM Width",
+  "steps": null
+ },
+ "ride2_pitchmain": {
+  "name": "Ride2 PitchMain",
+  "steps": null
+ },
+ "ride2_pitchohrm": {
+  "name": "Ride2 PitchOhRm",
+  "steps": null
+ },
+ "ride2_filter_lo": {
+  "name": "Ride2 Filter Lo",
+  "steps": null
+ },
+ "ride2_filter_hi": {
+  "name": "Ride2 Filter Hi",
+  "steps": null
+ },
+ "flex1_solo": {
+  "name": "Flex1 Solo",
+  "steps": null
+ },
+ "flex1_mute": {
+  "name": "Flex1 Mute",
+  "steps": null
+ },
+ "flex1_level": {
+  "name": "Flex1 Level",
+  "steps": null
+ },
+ "flex1_oh_level": {
+  "name": "Flex1 OH Level",
+  "steps": null
+ },
+ "flex1_oh_pan": {
+  "name": "Flex1 OH Pan",
+  "steps": null
+ },
+ "flex1_oh_width": {
+  "name": "Flex1 OH Width",
+  "steps": null
+ },
+ "flex1_rm_level": {
+  "name": "Flex1 RM Level",
+  "steps": null
+ },
+ "flex1_rm_pan": {
+  "name": "Flex1 RM Pan",
+  "steps": null
+ },
+ "flex1_rm_width": {
+  "name": "Flex1 RM Width",
+  "steps": null
+ },
+ "flex1_pitchmain": {
+  "name": "Flex1 PitchMain",
+  "steps": null
+ },
+ "flex1_pitchohrm": {
+  "name": "Flex1 PitchOhRm",
+  "steps": null
+ },
+ "flex1_filter_lo": {
+  "name": "Flex1 Filter Lo",
+  "steps": null
+ },
+ "flex1_filter_hi": {
+  "name": "Flex1 Filter Hi",
+  "steps": null
+ },
+ "flex2_solo": {
+  "name": "Flex2 Solo",
+  "steps": null
+ },
+ "flex2_mute": {
+  "name": "Flex2 Mute",
+  "steps": null
+ },
+ "flex2_level": {
+  "name": "Flex2 Level",
+  "steps": null
+ },
+ "flex2_oh_level": {
+  "name": "Flex2 OH Level",
+  "steps": null
+ },
+ "flex2_oh_pan": {
+  "name": "Flex2 OH Pan",
+  "steps": null
+ },
+ "flex2_oh_width": {
+  "name": "Flex2 OH Width",
+  "steps": null
+ },
+ "flex2_rm_level": {
+  "name": "Flex2 RM Level",
+  "steps": null
+ },
+ "flex2_rm_pan": {
+  "name": "Flex2 RM Pan",
+  "steps": null
+ },
+ "flex2_rm_width": {
+  "name": "Flex2 RM Width",
+  "steps": null
+ },
+ "flex2_pitchmain": {
+  "name": "Flex2 PitchMain",
+  "steps": null
+ },
+ "flex2_pitchohrm": {
+  "name": "Flex2 PitchOhRm",
+  "steps": null
+ },
+ "flex2_filter_lo": {
+  "name": "Flex2 Filter Lo",
+  "steps": null
+ },
+ "flex2_filter_hi": {
+  "name": "Flex2 Filter Hi",
+  "steps": null
+ },
+ "flex3_solo": {
+  "name": "Flex3 Solo",
+  "steps": null
+ },
+ "flex3_mute": {
+  "name": "Flex3 Mute",
+  "steps": null
+ },
+ "flex3_level": {
+  "name": "Flex3 Level",
+  "steps": null
+ },
+ "flex3_oh_level": {
+  "name": "Flex3 OH Level",
+  "steps": null
+ },
+ "flex3_oh_pan": {
+  "name": "Flex3 OH Pan",
+  "steps": null
+ },
+ "flex3_oh_width": {
+  "name": "Flex3 OH Width",
+  "steps": null
+ },
+ "flex3_rm_level": {
+  "name": "Flex3 RM Level",
+  "steps": null
+ },
+ "flex3_rm_pan": {
+  "name": "Flex3 RM Pan",
+  "steps": null
+ },
+ "flex3_rm_width": {
+  "name": "Flex3 RM Width",
+  "steps": null
+ },
+ "flex3_pitchmain": {
+  "name": "Flex3 PitchMain",
+  "steps": null
+ },
+ "flex3_pitchohrm": {
+  "name": "Flex3 PitchOhRm",
+  "steps": null
+ },
+ "flex3_filter_lo": {
+  "name": "Flex3 Filter Lo",
+  "steps": null
+ },
+ "flex3_filter_hi": {
+  "name": "Flex3 Filter Hi",
+  "steps": null
+ },
+ "ch_kick_level": {
+  "name": "Ch Kick Level",
+  "steps": null
+ },
+ "ch_kick_pan": {
+  "name": "Ch Kick Pan",
+  "steps": null
+ },
+ "ch_kick_solo": {
+  "name": "Ch Kick Solo",
+  "steps": null
+ },
+ "ch_kick_mute": {
+  "name": "Ch Kick Mute",
+  "steps": null
+ },
+ "ch_snare_level": {
+  "name": "Ch Snare Level",
+  "steps": null
+ },
+ "ch_snare_pan": {
+  "name": "Ch Snare Pan",
+  "steps": null
+ },
+ "ch_snare_solo": {
+  "name": "Ch Snare Solo",
+  "steps": null
+ },
+ "ch_snare_mute": {
+  "name": "Ch Snare Mute",
+  "steps": null
+ },
+ "ch_hihat_level": {
+  "name": "Ch HiHat Level",
+  "steps": null
+ },
+ "ch_hihat_pan": {
+  "name": "Ch HiHat Pan",
+  "steps": null
+ },
+ "ch_hihat_solo": {
+  "name": "Ch HiHat Solo",
+  "steps": null
+ },
+ "ch_hihat_mute": {
+  "name": "Ch HiHat Mute",
+  "steps": null
+ },
+ "ch_tom_1_level": {
+  "name": "Ch Tom 1 Level",
+  "steps": null
+ },
+ "ch_tom_1_pan": {
+  "name": "Ch Tom 1 Pan",
+  "steps": null
+ },
+ "ch_tom_1_solo": {
+  "name": "Ch Tom 1 Solo",
+  "steps": null
+ },
+ "ch_tom_1_mute": {
+  "name": "Ch Tom 1 Mute",
+  "steps": null
+ },
+ "ch_tom_2_level": {
+  "name": "Ch Tom 2 Level",
+  "steps": null
+ },
+ "ch_tom_2_pan": {
+  "name": "Ch Tom 2 Pan",
+  "steps": null
+ },
+ "ch_tom_2_solo": {
+  "name": "Ch Tom 2 Solo",
+  "steps": null
+ },
+ "ch_tom_2_mute": {
+  "name": "Ch Tom 2 Mute",
+  "steps": null
+ },
+ "ch_tom_3_level": {
+  "name": "Ch Tom 3 Level",
+  "steps": null
+ },
+ "ch_tom_3_pan": {
+  "name": "Ch Tom 3 Pan",
+  "steps": null
+ },
+ "ch_tom_3_solo": {
+  "name": "Ch Tom 3 Solo",
+  "steps": null
+ },
+ "ch_tom_3_mute": {
+  "name": "Ch Tom 3 Mute",
+  "steps": null
+ },
+ "ch_tom_4_level": {
+  "name": "Ch Tom 4 Level",
+  "steps": null
+ },
+ "ch_tom_4_pan": {
+  "name": "Ch Tom 4 Pan",
+  "steps": null
+ },
+ "ch_tom_4_solo": {
+  "name": "Ch Tom 4 Solo",
+  "steps": null
+ },
+ "ch_tom_4_mute": {
+  "name": "Ch Tom 4 Mute",
+  "steps": null
+ },
+ "ch_flex1_level": {
+  "name": "Ch Flex1 Level",
+  "steps": null
+ },
+ "ch_flex1_pan": {
+  "name": "Ch Flex1 Pan",
+  "steps": null
+ },
+ "ch_flex1_solo": {
+  "name": "Ch Flex1 Solo",
+  "steps": null
+ },
+ "ch_flex1_mute": {
+  "name": "Ch Flex1 Mute",
+  "steps": null
+ },
+ "ch_flex2_level": {
+  "name": "Ch Flex2 Level",
+  "steps": null
+ },
+ "ch_flex2_pan": {
+  "name": "Ch Flex2 Pan",
+  "steps": null
+ },
+ "ch_flex2_solo": {
+  "name": "Ch Flex2 Solo",
+  "steps": null
+ },
+ "ch_flex2_mute": {
+  "name": "Ch Flex2 Mute",
+  "steps": null
+ },
+ "ch_flex3_level": {
+  "name": "Ch Flex3 Level",
+  "steps": null
+ },
+ "ch_flex3_pan": {
+  "name": "Ch Flex3 Pan",
+  "steps": null
+ },
+ "ch_flex3_solo": {
+  "name": "Ch Flex3 Solo",
+  "steps": null
+ },
+ "ch_flex3_mute": {
+  "name": "Ch Flex3 Mute",
+  "steps": null
+ },
+ "ch_oh_level": {
+  "name": "Ch OH Level",
+  "steps": null
+ },
+ "ch_oh_pan": {
+  "name": "Ch OH Pan",
+  "steps": null
+ },
+ "ch_oh_width": {
+  "name": "Ch OH Width",
+  "steps": null
+ },
+ "ch_oh_solo": {
+  "name": "Ch OH Solo",
+  "steps": null
+ },
+ "ch_oh_mute": {
+  "name": "Ch OH Mute",
+  "steps": null
+ },
+ "ch_room_level": {
+  "name": "Ch Room Level",
+  "steps": null
+ },
+ "ch_room_pan": {
+  "name": "Ch Room Pan",
+  "steps": null
+ },
+ "ch_room_width": {
+  "name": "Ch Room Width",
+  "steps": null
+ },
+ "ch_room_solo": {
+  "name": "Ch Room Solo",
+  "steps": null
+ },
+ "ch_room_mute": {
+  "name": "Ch Room Mute",
+  "steps": null
+ },
+ "ch_bus_level": {
+  "name": "Ch Bus Level",
+  "steps": null
+ },
+ "ch_bus_pan": {
+  "name": "Ch Bus Pan",
+  "steps": null
+ },
+ "ch_bus_width": {
+  "name": "Ch Bus Width",
+  "steps": null
+ },
+ "ch_bus_solo": {
+  "name": "Ch Bus Solo",
+  "steps": null
+ },
+ "ch_bus_mute": {
+  "name": "Ch Bus Mute",
+  "steps": null
+ },
+ "ch_bus_loflt": {
+  "name": "Ch Bus LoFlt",
+  "steps": null
+ },
+ "ch_bus_hiflt": {
+  "name": "Ch Bus HiFlt",
+  "steps": null
+ },
+ "ch_send_1_level": {
+  "name": "Ch Send 1 Level",
+  "steps": null
+ },
+ "ch_send_1_pan": {
+  "name": "Ch Send 1 Pan",
+  "steps": null
+ },
+ "ch_send_1_width": {
+  "name": "Ch Send 1 Width",
+  "steps": null
+ },
+ "ch_send_1_solo": {
+  "name": "Ch Send 1 Solo",
+  "steps": null
+ },
+ "ch_send_1_mute": {
+  "name": "Ch Send 1 Mute",
+  "steps": null
+ },
+ "ch_send_2_level": {
+  "name": "Ch Send 2 Level",
+  "steps": null
+ },
+ "ch_send_2_pan": {
+  "name": "Ch Send 2 Pan",
+  "steps": null
+ },
+ "ch_send_2_width": {
+  "name": "Ch Send 2 Width",
+  "steps": null
+ },
+ "ch_send_2_solo": {
+  "name": "Ch Send 2 Solo",
+  "steps": null
+ },
+ "ch_send_2_mute": {
+  "name": "Ch Send 2 Mute",
+  "steps": null
+ },
+ "ch_master_level": {
+  "name": "Ch Master Level",
+  "steps": null
+ },
+ "ch_master_pan": {
+  "name": "Ch Master Pan",
+  "steps": null
+ },
+ "ch_master_width": {
+  "name": "Ch Master Width",
+  "steps": null
+ },
+ "ch_master_mute": {
+  "name": "Ch Master Mute",
+  "steps": null
+ },
+ "ch_master_loflt": {
+  "name": "Ch Master LoFlt",
+  "steps": null
+ },
+ "ch_master_hiflt": {
+  "name": "Ch Master HiFlt",
+  "steps": null
+ },
+ "bypass": {
+  "name": "Bypass",
+  "steps": 2,
+  "choices": [
+   "False",
+   "True"
+  ]
+ }
+}
